@@ -1,137 +1,176 @@
-# Smart Bin Challenge
+# ♻️ Smart Bin — AI-Powered Waste Classification
 
-*Mini-project of the course **Deep Learning for Image Analysis**, for Master's students at
-PSL University, Dauphine Paris and Dauphine Tunis.*
+**A computer vision project for classifying everyday waste into five material categories, with an interactive Streamlit interface and explainable predictions.**
 
-Build an app that looks at a photo of waste and says what it is made of:
-**cardboard, glass, metal, paper or plastic**. Train it, put it online, and climb the [class leaderboard](https://smart-bin-j11f.onrender.com).
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+![Categories](https://img.shields.io/badge/Classes-5-16856A)
 
-You work in pairs, for one session of 3 hours.
+> Developed as part of the **Deep Learning for Image Analysis** course at **Université Paris Dauphine–PSL**. This repository documents the implementation, experiments, evaluation, and deployment of the project.
 
+## Overview
+
+Sorting waste correctly can be difficult when material types look similar. **Smart Bin** demonstrates an image-based approach to identifying the main material of a photographed object. It combines transfer learning, a lightweight prediction interface, and human-readable recycling guidance.
+
+The application supports **image upload or camera capture** and predicts one of five categories:
+
+| 📦 Cardboard | 🫙 Glass | 🥫 Metal | 📄 Paper | 🧴 Plastic |
+|---|---|---|---|---|
+
+Recycling instructions are informative and **not a substitute for local sorting regulations**.
+
+## Key features
+
+- **Five-class image recognition** with an ImageNet-pretrained EfficientNet-B0 checkpoint.
+- **Interactive Streamlit app** for uploading or photographing an item.
+- **Per-class softmax scores** and a warning for low-confidence predictions.
+- **Optional Grad-CAM visualization** highlighting image regions associated with the predicted class.
+- **Experimental benchmarking** across MobileNetV3-Small, ResNet18, and EfficientNet-B0.
+- **Reproducibility artifacts**, including the fixed data split, evaluation reports, confusion matrix, and experiment results.
+- **Challenge submission interface**, protected by a team PIN and requiring a private API token.
+
+## Results
+
+The app currently loads the **EXP-401 EfficientNet-B0 checkpoint** from `model.pt`. Its reported performance on the fixed, stratified validation split is:
+
+| Metric | Result |
+|---|---:|
+| Validation accuracy | **83.0% (83 / 100)** |
+| Macro F1-score | **0.8298** |
+| Training images | 400 |
+| Validation images | 100 |
+| Classes | 5 |
+| Best checkpoint | EXP-401, epoch 7 |
+
+These results are from a **small validation set (20 images per category)** used during model selection, **not** a held-out independent test. Differences between closely ranked configurations should not be treated as established generalization gains.
+
+In the project's separate challenge leaderboard, the best live submission observed during development scored **0.776** (77.6%). This is a competition score on a different evaluation set and is **not directly comparable** to the validation accuracy above.
+
+### Evaluation artifacts
+
+- [Evaluation report](evaluation_results/report.md) — methodology, limitations, and error analysis.
+- [Per-class metrics](evaluation_results/per_class.csv) and [confusion matrix](evaluation_results/confusion_matrix.csv).
+- [Grad-CAM examples](evaluation_results/gradcam.jpg) and [misclassification gallery](evaluation_results/misclassifications.jpg).
+- [Optimization comparison](optimization_results/report.md) — ensembles and test-time augmentation explored separately from the deployed model.
+
+![Grad-CAM validation examples](evaluation_results/gradcam.jpg)
+
+## Model and approach
+
+```text
+Waste image (upload / camera)
+          │
+          ▼
+Resize to 224 × 224 + ImageNet normalization
+          │
+          ▼
+EfficientNet-B0 (transfer learning)
+          │
+          ▼
+5-class classifier + softmax scores
+          │
+          ├──► Predicted material + sorting tips
+          └──► Optional Grad-CAM explanation
 ```
- data/train ──> train.py ──> model.pt ──> app.py (your Streamlit app) ──> leaderboard
- 500 images     you write     your        you design                      score and rank
-                this          model
-```
 
-## 1. Get the code
+The workflow uses 500 labeled training-source images (100 per material), a fixed **80/20 split**, and augmentation during training. The experiments compare supported pretrained backbones, training settings, and additional inference strategies. The deployed checkpoint is the **single-model EXP-401 configuration**, not the experimental multi-model ensemble.
 
-One of you clicks **Use this template > Create a new repository** (choose **Private**) and invites the other in
-*Settings > Collaborators*. Then, on your laptop:
+## Run locally
+
+### 1. Clone and install
 
 ```bash
-git clone <the address of YOUR repository>
-cd <its folder>
+git clone https://github.com/SoumayaRomdhani/smart-bin-challenge.git
+cd smart-bin-challenge
 python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
+```
+
+Activate the environment:
+
+```powershell
+# Windows PowerShell
+.\.venv\Scripts\Activate.ps1
+```
+
+```bash
+# macOS / Linux
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
 ```
 
-## 2. Write the missing parts
+### 2. Launch the application
 
-| File | What is in it | Your work |
-|---|---|---|
-| `model.py` | the network | `TO_DO 1` adapt it to 5 classes, `TO_DO 2` compute probabilities |
-| `train.py` | the training | `TO_DO 3` training step, `TO_DO 4` accuracy, `TO_DO 5` data augmentation |
-| `app.py` | your app | `TO_DO 6` and `TO_DO 7`: make it yours |
-| `api.py` | the calls to the leaderboard | nothing, but read it |
+The repository includes the model checkpoint `model.pt`, used by the app:
 
 ```bash
-python check.py             # are my TO_DOs correct?
-python train.py             # trains and saves the best model in model.pt
-streamlit run app.py        # opens your app
+streamlit run app.py
 ```
 
-Start with `TO_DO 1` to `4` and a first simple model. **Get a first score on the leaderboard early**, then improve.
+Open the local address provided by Streamlit, then choose **Classify** to upload an image or use your camera. The **About** tab presents the validation results and explainability artifacts.
 
-## 3. Keep your secrets secret
+**Note:** The **Submit** tab is a separate classroom competition feature. It requires authorized credentials, a PIN, the provided test images, and an available leaderboard service. **The public classifier does not require a team token.**
 
-Your token is like a password: whoever has it can submit in your name. So it never goes in the code or on GitHub.
+### 3. Optional: challenge credentials
 
-1. Copy `.env.example` and name the copy `.env`.
-2. Fill in `TEAM_TOKEN` (given in class) and choose an `APP_PIN`. `API_URL` is already there.
-3. Run `git status`: `.env` must **not** appear. The `.gitignore` file tells git to ignore it.
+To use the competition submission feature locally, copy `.env.example` to `.env` and fill in the corresponding values:
 
-Pushed it by mistake? Deleting the file is not enough, because git keeps the history. Ask for a new token.
-
-## 4. Submit
-
-In your app, open the **Submit** tab: check your token, predict the test images, send. You have **10 submissions**.
-
-The app writes the CSV file for you. If you create it yourself, follow `data/sample_submission.csv` (random answers):
-
-```
-id,prediction
-000f24d99f,cardboard
-004c0a15be,glass
-005fdac7cd,glass
-...
+```dotenv
+API_URL=https://smart-bin-j11f.onrender.com
+TEAM_TOKEN=your_private_team_token
+APP_PIN=your_private_pin
 ```
 
-- The first line is exactly `id,prediction`, with a comma between the columns.
-- One line per test image, 1,040 in total. The `id` is the file name without `.jpg`.
-- The prediction is a class name in lower case: `cardboard`, `glass`, `metal`, `paper` or `plastic`.
+**Never commit `.env`, `.streamlit/secrets.toml`, or real credentials to GitHub.** For Streamlit Community Cloud, configure these through the app's Secrets settings instead.
 
-Your app sends the predictions to the leaderboard's **API** and reads the answer, which starts with a status code:
+## Project structure
 
-| Code | Meaning |
-|---|---|
-| 200 | accepted: here is your score |
-| 401 | wrong token |
-| 403 | submissions are closed |
-| 422 | something is wrong in the CSV: the message says what (no attempt used) |
-| 429 | no attempts left |
+```text
+smart-bin-challenge/
+├── app.py                  # Streamlit user interface
+├── model.py                # Architecture, preprocessing, inference
+├── train.py                # Training and experiment configuration
+├── api.py                  # Challenge leaderboard API client
+├── check.py                # Project checks
+├── benchmark.py            # Model comparisons
+├── eda.py                  # Dataset exploration
+├── model.pt                # Deployed checkpoint
+├── data/                   # Course-provided image datasets
+├── eda_results/            # Split manifest and exploratory results
+├── baseline_results/       # Baseline training artifacts
+├── benchmark_results/      # Architecture benchmarks
+├── sprint4_results/        # Optimized training runs
+├── evaluation_results/     # Metrics and visual explanations
+├── optimization_results/   # TTA/ensemble analysis
+├── requirements.txt
+├── .env.example            # Placeholder configuration (no secrets)
+└── CREDITS.md              # Dataset sources and attribution
+```
 
-The live score uses half of the test images. The other half decides the **final ranking**, using your best live submission.
+## Deployment
 
-## 5. Put your app online
+This project is designed for **Streamlit Community Cloud**:
 
-1. Push your work, including `model.pt`:
-   `git add .`, then `git status` (no `.env`?), `git commit -m "Our first model"`, `git push`.
-2. On [share.streamlit.io](https://share.streamlit.io), sign in with GitHub, create an app from your repository, main file `app.py`.
-3. In the app's settings, open **Secrets** and write your three values, this time with quotes:
-   ```toml
-   API_URL = "https://smart-bin-j11f.onrender.com"
-   TEAM_TOKEN = "SB-..."
-   APP_PIN = "..."
-   ```
-4. Open your app on your phone and take a photo of something.
+1. Connect your GitHub account at [share.streamlit.io](https://share.streamlit.io/).
+2. Select this repository and the **main** branch.
+3. Set the main file path to **`app.py`** and deploy.
+4. Only if you need the challenge submission feature, add `API_URL`, `TEAM_TOKEN`, and `APP_PIN` in **Advanced settings → Secrets**.
 
-## 6. Make it better
+The classifier can be demonstrated without exposing competition credentials.
 
-Anything goes, as long as you start from one of these three models:
+## Limitations and next steps
 
-| `MODEL` | Good to know |
-|---|---|
-| `mobilenet_v3_small` | the fastest without a GPU: start here |
-| `resnet18` | the one from the transfer learning lab |
-| `efficientnet_b0` | often better, but slow to train on a CPU |
+This is a course-scale prototype, not an industrial sorting system. The validation dataset is small, the five labels describe **material classes rather than recyclability**, the softmax scores are **not calibrated probabilities**, and the model may fail on mixed-material, dirty, or unusual objects. Future work could evaluate on a separate unseen dataset, calibrate confidence, and benchmark robustness on real-world phone photos.
 
-Some ideas: augmentation, dropout, a different head, more layers to train, a smaller learning rate for the old layers, more
-epochs, averaging several predictions of the same image. Look at the photos your model gets wrong: what do they have in common?
+## Acknowledgments and dataset attribution
 
-Change one thing at a time and keep a table: it shows which ideas worked.
+Created for **Deep Learning for Image Analysis**, Université Paris Dauphine–PSL. Course images were adapted from **RealWaste**, **TACO**, and **TrashNet**; see [CREDITS.md](CREDITS.md) for the original sources, papers, and applicable licenses.
 
-| What we changed | Validation accuracy | What we think |
-|---|---|---|
-| first model | | |
+---
 
-## Evaluation
-
-Your grade for this mini-project takes into account:
-
-1. **Your final score** on the leaderboard.
-2. **Your Streamlit app**, online and working.
-3. **Your ideas.** Be creative: change the hyperparameters, the model's layers, the way you prepare and augment the training
-   images, or add features to your app. Every smart idea counts, so explain yours in the **About** tab of your app.
-
-## Rules
-
-1. Only the three models above, with their ImageNet weights.
-2. Train only on `data/train`: no other images, and no labelling of the test images by hand.
-3. Your code must reproduce your predictions: you may be asked to run it again.
-
-## Data
-
-`data/train` has 100 images per class. `data/test` has 1,040 images without labels. All are 256 × 256, taken in very different places.
-`data/sample_submission.csv` shows the expected format. Image credits: [CREDITS.md](CREDITS.md).
+**Project by [Soumaya Romdhani](https://github.com/SoumayaRomdhani)** · Computer Vision · Transfer Learning · Explainable AI · Streamlit
