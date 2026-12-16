@@ -1,0 +1,6 @@
+actual,cardboard,glass,metal,paper,plastic
+cardboard,17,0,1,2,0
+glass,0,17,2,0,1
+metal,1,4,14,0,1
+paper,1,0,1,18,0
+plastic,0,2,0,1,17
