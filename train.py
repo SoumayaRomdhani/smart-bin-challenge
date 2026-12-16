@@ -1,4 +1,5 @@
 """Train the Sprint 2 baseline from the Sprint 1 manifest. Run: python train.py"""
+import argparse
 import csv
 import json
 import os
@@ -13,7 +14,7 @@ from torch import nn
 from torch.utils.data import DataLoader, Subset
 from torchvision.datasets import ImageFolder
 
-from model import CLASSES, build_model, eval_transform, load_model, predict, save_model
+from model import CLASSES, MODELS, build_model, eval_transform, load_model, predict, save_model
 
 MODEL = "mobilenet_v3_small"
 EPOCHS, BATCH_SIZE, SEED = 15, 32, 42
@@ -83,19 +84,19 @@ def evaluate(model, loader):
     return run_epoch(model, loader, nn.CrossEntropyLoss())[1]
 
 
-def write_csv(name, rows):
-    with (OUT / name).open("w", newline="", encoding="utf-8") as stream:
+def write_csv(path, rows):
+    with path.open("w", newline="", encoding="utf-8") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
 
 
-def plots(history, matrix):
+def plots(history, matrix, name, out):
     """Draw directly with Pillow, already required by the challenge."""
     ink, teal, orange = "#243447", "#007c83", "#ac5020"
     image = Image.new("RGB", (860, 340), "white")
     draw = ImageDraw.Draw(image)
-    draw.text((28, 12), "MobileNetV3 Small  /  Learning curves", fill=ink, font_size=22)
+    draw.text((28, 12), f"{name}  /  Learning curves", fill=ink, font_size=22)
     draw.text((600, 18), "Training", fill=teal, font_size=16)
     draw.text((691, 18), "Validation", fill=orange, font_size=16)
     for n, metric in enumerate(("loss", "accuracy")):
@@ -113,7 +114,7 @@ def plots(history, matrix):
         for epoch in (1, 5, 10, 15):
             draw.text((left + (epoch-1)*320/14-4, 278), str(epoch), fill=ink)
         draw.text((left+145, 298), "Epoch", fill=ink)
-    image.save(OUT / "learning_curves.png")
+    image.save(out / "learning_curves.png")
     image = Image.new("RGB", (600, 435), "white")
     draw = ImageDraw.Draw(image)
     draw.text((22, 15), "Validation confusion matrix", fill=ink, font_size=22)
@@ -126,20 +127,30 @@ def plots(history, matrix):
             v = value / max(1, matrix.max().item())
             draw.rectangle((x,y,x+88,y+56), fill=(int(240-217*v), int(247-140*v), int(249-129*v)))
             draw.text((x+44,y+28), str(value), anchor="mm", fill="white" if v>.65 else ink, font_size=18)
-    image.save(OUT / "confusion_matrix.png")
+    image.save(out / "confusion_matrix.png")
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--model", choices=MODELS, default=MODEL)
+    parser.add_argument("--output", type=Path, help="Fresh directory for checkpoint and reports")
+    args = parser.parse_args()
+    out = args.output or (OUT if args.model == MODEL else Path("benchmark_results") / args.model)
+    checkpoint = Path("model.pt") if args.output is None and args.model == MODEL else out / "model.pt"
+    if out.exists() and any(out.iterdir()):
+        parser.error(f"{out} already contains results. Choose a fresh --output directory.")
+    if checkpoint.exists():
+        parser.error(f"{checkpoint} exists. Choose a fresh --output directory.")
     os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
     random.seed(SEED)
     torch.manual_seed(SEED)
     torch.use_deterministic_algorithms(True)
     torch.set_num_threads(min(4, torch.get_num_threads()))
     train, val = make_loaders()
-    model = build_model(MODEL, pretrained=True).to(DEVICE)
+    model = build_model(args.model, pretrained=True).to(DEVICE)
     optimizer = torch.optim.AdamW((p for p in model.parameters() if p.requires_grad), lr=LEARNING_RATE)
     criterion = nn.CrossEntropyLoss()
-    OUT.mkdir(exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     best, history = (-1, 0), []
     start = time.perf_counter()
     for epoch in range(1, EPOCHS+1):
@@ -153,11 +164,11 @@ def main():
         history.append(row)
         if (val_acc, -val_loss) > best:
             best, best_epoch = (val_acc, -val_loss), epoch
-            save_model(model, MODEL)
-        write_csv("history.csv", history)
+            save_model(model, args.model, checkpoint)
+        write_csv(out / "history.csv", history)
         print(f"Epoch {epoch:2d}  train {acc:.1%}  validation {val_acc:.1%}", flush=True)
     seconds = time.perf_counter()-start
-    restored = load_model().to(DEVICE)
+    restored = load_model(checkpoint).to(DEVICE)
     _, restored_acc, matrix = run_epoch(restored, val, criterion)
     with Image.open(val.dataset.dataset.samples[val.dataset.indices[0]][0]) as image:
         probs = predict(restored, [image])
@@ -169,14 +180,15 @@ def main():
         support, predicted = matrix[i].sum().item(), matrix[:,i].sum().item()
         scores.append(dict(label=label, precision=tp/max(1,predicted), recall=tp/support,
                            f1=2*tp/(predicted+support), support=support))
-    write_csv("per_class.csv", scores)
-    plots(history, matrix)
+    write_csv(out / "per_class.csv", scores)
+    plots(history, matrix, args.model, out)
     summary = dict(best=history[best_epoch-1], seconds=seconds, device=DEVICE,
                    hardware=torch.cuda.get_device_name() if DEVICE=="cuda" else platform.processor(),
                    macro_f1=sum(r["f1"] for r in scores)/len(scores), confusion_matrix=matrix.tolist())
-    (OUT / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    (out / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(summary)
 
 
 if __name__ == "__main__":
     main()
+
