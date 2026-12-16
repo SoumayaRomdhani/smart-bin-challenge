@@ -11,7 +11,7 @@ import requests
 import streamlit as st
 from dotenv import load_dotenv
 
-load_dotenv()       # on your laptop: read the .env file
+
 
 
 class ApiError(Exception):
@@ -24,6 +24,7 @@ class ApiError(Exception):
 
 def get_secret(name):
     """On your laptop, secrets come from .env. Online, from the Secrets box of Streamlit. Never from the code."""
+    load_dotenv()
     value = os.getenv(name)
     if not value:
         try:
