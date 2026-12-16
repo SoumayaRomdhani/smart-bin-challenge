@@ -1,0 +1,11 @@
+# Keep cross-platform text files consistent
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+
+# Trained models and images are binary
+*.pt binary
+*.png binary
+*.jpg binary
+*.jpeg binary
