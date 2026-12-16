@@ -1,0 +1,53 @@
+{
+  "best": {
+    "epoch": 10,
+    "train_loss": 0.35332022309303285,
+    "train_accuracy": 0.9425,
+    "val_loss": 0.5583390283584595,
+    "val_accuracy": 0.83,
+    "learning_rate": 0.001,
+    "training_seconds": 21.427889699989464,
+    "epoch_seconds": 26.925255200010724
+  },
+  "seconds": 380.6760228999774,
+  "device": "cpu",
+  "hardware": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "macro_f1": 0.8287154934138247,
+  "confusion_matrix": [
+    [
+      16,
+      0,
+      0,
+      3,
+      1
+    ],
+    [
+      0,
+      17,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      4,
+      14,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      18,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      18
+    ]
+  ]
+}
