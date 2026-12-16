@@ -1,0 +1,25 @@
+{
+  "manifest": "3f7c61ed74f64aa3cbee3e8caebbc82481bd51e52df49cc3b132ab4aea426c36",
+  "inputs": "001b126484a241f62d11b872ad6b0790deba9bbab302e8ab1e605eba15a79e09",
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic"
+  ],
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "pillow": "13.0.0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "batch_size": 8,
+  "threads": 4,
+  "model_code": "415fadcadf11eadcc1e343c90a0e95faaee6ac1930959242e427a3b021d4edcd",
+  "script": "a9206fae21c8b77c68f613659148fc9a5563624985e9723286a2ecc69b6502e8",
+  "checkpoints": {
+    "E": "d6841da26d79da07d409ce6a54935ce008d4a9e06f3321f09cfd895cf13e7af8",
+    "B": "528b03fe918d5901ccd74f47153d30b7dad29b1a1bda1763e1029ca901eaede0",
+    "M": "1f29336d3db9d34eac9084350d5a2c3e588a745e2cc8736b97edbc6ddae15d63",
+    "R": "fc706974e05ccb04034c2f432e4ee688cc6946049f764c4761113f464171bf14"
+  }
+}

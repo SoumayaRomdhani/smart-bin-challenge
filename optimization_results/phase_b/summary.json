@@ -1,0 +1,115 @@
+{
+  "baseline": {
+    "val_loss": 0.6158227837085724,
+    "accuracy": 0.83,
+    "macro_f1": 0.8298356607518622,
+    "recall": {
+      "cardboard": 0.85,
+      "glass": 0.85,
+      "metal": 0.7,
+      "paper": 0.9,
+      "plastic": 0.85
+    },
+    "matrix": [
+      [
+        17,
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        17,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        4,
+        14,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        18,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        17
+      ]
+    ]
+  },
+  "candidate": {
+    "val_loss": 0.7202855038642884,
+    "accuracy": 0.8,
+    "macro_f1": 0.7989626469371963,
+    "recall": {
+      "cardboard": 0.75,
+      "glass": 0.9,
+      "metal": 0.8,
+      "paper": 0.9,
+      "plastic": 0.65
+    },
+    "matrix": [
+      [
+        15,
+        1,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        18,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        3,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        18,
+        0
+      ],
+      [
+        1,
+        4,
+        2,
+        0,
+        13
+      ]
+    ]
+  },
+  "best_epoch": 1,
+  "stop": "patience 3",
+  "training_seconds": 83.31331319999299,
+  "wall_seconds": 110.59070189998602,
+  "split_sha256": "3f7c61ed74f64aa3cbee3e8caebbc82481bd51e52df49cc3b132ab4aea426c36",
+  "source_sha256": "d6841da26d79da07d409ce6a54935ce008d4a9e06f3321f09cfd895cf13e7af8",
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic"
+  ],
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu"
+}

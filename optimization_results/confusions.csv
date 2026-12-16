@@ -1,0 +1,131 @@
+candidate,actual,cardboard,glass,metal,paper,plastic
+E,cardboard,17,0,1,2,0
+E,glass,0,17,2,0,1
+E,metal,1,4,14,0,1
+E,paper,1,0,1,18,0
+E,plastic,0,2,0,1,17
+E flip-TTA,cardboard,17,0,1,2,0
+E flip-TTA,glass,0,17,2,0,1
+E flip-TTA,metal,1,5,13,0,1
+E flip-TTA,paper,1,0,1,18,0
+E flip-TTA,plastic,0,3,1,0,16
+B,cardboard,16,0,0,3,1
+B,glass,0,17,2,0,1
+B,metal,1,4,14,0,1
+B,paper,1,0,1,18,0
+B,plastic,0,1,0,1,18
+B flip-TTA,cardboard,16,0,0,3,1
+B flip-TTA,glass,0,17,2,0,1
+B flip-TTA,metal,1,4,14,0,1
+B flip-TTA,paper,1,0,1,18,0
+B flip-TTA,plastic,0,2,0,1,17
+M,cardboard,17,0,0,2,1
+M,glass,0,18,1,0,1
+M,metal,0,2,15,0,3
+M,paper,2,0,2,16,0
+M,plastic,0,5,0,1,14
+M flip-TTA,cardboard,17,0,1,1,1
+M flip-TTA,glass,0,18,1,0,1
+M flip-TTA,metal,0,2,15,0,3
+M flip-TTA,paper,2,0,2,16,0
+M flip-TTA,plastic,0,7,0,0,13
+R,cardboard,15,0,1,3,1
+R,glass,0,15,2,1,2
+R,metal,0,2,16,0,2
+R,paper,4,0,1,15,0
+R,plastic,0,3,1,1,15
+R flip-TTA,cardboard,15,0,1,3,1
+R flip-TTA,glass,0,15,2,1,2
+R flip-TTA,metal,0,2,16,0,2
+R flip-TTA,paper,4,0,1,15,0
+R flip-TTA,plastic,0,2,0,1,17
+E+B,cardboard,16,0,1,3,0
+E+B,glass,0,17,2,0,1
+E+B,metal,1,4,14,0,1
+E+B,paper,1,0,1,18,0
+E+B,plastic,0,2,0,1,17
+E+B flip-TTA,cardboard,16,0,1,3,0
+E+B flip-TTA,glass,0,17,2,0,1
+E+B flip-TTA,metal,1,4,14,0,1
+E+B flip-TTA,paper,1,0,1,18,0
+E+B flip-TTA,plastic,0,2,0,1,17
+E+M,cardboard,17,0,0,2,1
+E+M,glass,0,18,1,0,1
+E+M,metal,0,2,15,0,3
+E+M,paper,1,0,2,17,0
+E+M,plastic,0,5,0,1,14
+E+M flip-TTA,cardboard,17,0,0,2,1
+E+M flip-TTA,glass,0,18,1,0,1
+E+M flip-TTA,metal,0,2,15,0,3
+E+M flip-TTA,paper,1,0,2,17,0
+E+M flip-TTA,plastic,0,7,0,0,13
+E+R,cardboard,16,0,0,3,1
+E+R,glass,0,15,2,1,2
+E+R,metal,1,2,17,0,0
+E+R,paper,1,0,1,18,0
+E+R,plastic,0,3,0,1,16
+E+R flip-TTA,cardboard,16,0,0,3,1
+E+R flip-TTA,glass,0,15,3,0,2
+E+R flip-TTA,metal,1,3,16,0,0
+E+R flip-TTA,paper,1,0,1,18,0
+E+R flip-TTA,plastic,0,4,0,1,15
+B+M,cardboard,17,0,0,2,1
+B+M,glass,0,18,1,0,1
+B+M,metal,1,2,15,0,2
+B+M,paper,2,0,2,16,0
+B+M,plastic,0,5,0,1,14
+B+M flip-TTA,cardboard,17,0,0,2,1
+B+M flip-TTA,glass,0,18,1,0,1
+B+M flip-TTA,metal,1,2,15,0,2
+B+M flip-TTA,paper,2,0,2,16,0
+B+M flip-TTA,plastic,0,5,0,1,14
+B+R,cardboard,16,0,0,3,1
+B+R,glass,0,15,2,1,2
+B+R,metal,1,2,17,0,0
+B+R,paper,1,0,1,18,0
+B+R,plastic,0,3,0,1,16
+B+R flip-TTA,cardboard,16,0,0,3,1
+B+R flip-TTA,glass,0,16,1,1,2
+B+R flip-TTA,metal,1,3,16,0,0
+B+R flip-TTA,paper,0,0,1,19,0
+B+R flip-TTA,plastic,0,3,0,1,16
+M+R,cardboard,16,0,1,2,1
+M+R,glass,0,16,2,0,2
+M+R,metal,0,2,15,0,3
+M+R,paper,1,0,2,17,0
+M+R,plastic,0,5,0,1,14
+M+R flip-TTA,cardboard,15,0,1,3,1
+M+R flip-TTA,glass,0,16,2,1,1
+M+R flip-TTA,metal,0,2,15,0,3
+M+R flip-TTA,paper,1,0,2,17,0
+M+R flip-TTA,plastic,0,5,0,1,14
+E+B+M+R,cardboard,17,0,0,2,1
+E+B+M+R,glass,0,17,1,0,2
+E+B+M+R,metal,1,2,17,0,0
+E+B+M+R,paper,1,0,1,18,0
+E+B+M+R,plastic,0,5,0,1,14
+E+B+M+R flip-TTA,cardboard,16,0,0,3,1
+E+B+M+R flip-TTA,glass,0,16,2,0,2
+E+B+M+R flip-TTA,metal,1,2,17,0,0
+E+B+M+R flip-TTA,paper,0,0,2,18,0
+E+B+M+R flip-TTA,plastic,0,5,0,1,14
+2E+R,cardboard,16,0,1,3,0
+2E+R,glass,0,16,2,0,2
+2E+R,metal,1,3,15,0,1
+2E+R,paper,0,0,1,19,0
+2E+R,plastic,0,3,0,1,16
+2E+R flip-TTA,cardboard,16,0,0,3,1
+2E+R flip-TTA,glass,0,16,2,0,2
+2E+R flip-TTA,metal,1,3,16,0,0
+2E+R flip-TTA,paper,0,0,1,19,0
+2E+R flip-TTA,plastic,0,4,0,1,15
+3E+B+M+R,cardboard,17,0,0,2,1
+3E+B+M+R,glass,0,16,2,0,2
+3E+B+M+R,metal,1,3,16,0,0
+3E+B+M+R,paper,1,0,1,18,0
+3E+B+M+R,plastic,0,3,0,1,16
+3E+B+M+R flip-TTA,cardboard,17,0,0,2,1
+3E+B+M+R flip-TTA,glass,0,16,2,0,2
+3E+B+M+R flip-TTA,metal,1,3,16,0,0
+3E+B+M+R flip-TTA,paper,0,0,1,19,0
+3E+B+M+R flip-TTA,plastic,0,5,0,1,14

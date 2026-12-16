@@ -1,0 +1,2601 @@
+candidate,path,actual,predicted
+E,data/train/cardboard/03488287fc.jpg,cardboard,paper
+E,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+E,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+E,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+E,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+E,data/train/cardboard/64b82b7ed6.jpg,cardboard,metal
+E,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+E,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+E,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+E,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+E,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+E,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+E,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+E,data/train/cardboard/b5ae2a94d1.jpg,cardboard,cardboard
+E,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+E,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+E,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+E,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+E,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+E,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+E,data/train/glass/0354a7d42a.jpg,glass,glass
+E,data/train/glass/083bab0297.jpg,glass,glass
+E,data/train/glass/09aa575076.jpg,glass,glass
+E,data/train/glass/25eae2cbc1.jpg,glass,glass
+E,data/train/glass/3610260610.jpg,glass,plastic
+E,data/train/glass/3811148afc.jpg,glass,glass
+E,data/train/glass/3a753fc2da.jpg,glass,glass
+E,data/train/glass/415195bc1f.jpg,glass,glass
+E,data/train/glass/45d2e95c92.jpg,glass,glass
+E,data/train/glass/5f5eb430f8.jpg,glass,glass
+E,data/train/glass/66890e625d.jpg,glass,metal
+E,data/train/glass/6a822305d2.jpg,glass,metal
+E,data/train/glass/950a3772e7.jpg,glass,glass
+E,data/train/glass/9c0224cfdf.jpg,glass,glass
+E,data/train/glass/adbb2cd5ed.jpg,glass,glass
+E,data/train/glass/b8b2a95ebf.jpg,glass,glass
+E,data/train/glass/bb67911d5b.jpg,glass,glass
+E,data/train/glass/d18a751515.jpg,glass,glass
+E,data/train/glass/d87b36e45b.jpg,glass,glass
+E,data/train/glass/e15485a68c.jpg,glass,glass
+E,data/train/metal/1a81059357.jpg,metal,metal
+E,data/train/metal/21006aac6c.jpg,metal,metal
+E,data/train/metal/25ca7d174e.jpg,metal,plastic
+E,data/train/metal/279ed657b1.jpg,metal,metal
+E,data/train/metal/3a96730994.jpg,metal,glass
+E,data/train/metal/5b24a5d22b.jpg,metal,metal
+E,data/train/metal/5b647008ef.jpg,metal,metal
+E,data/train/metal/6655de329b.jpg,metal,metal
+E,data/train/metal/66ff9dd68c.jpg,metal,metal
+E,data/train/metal/6801fe9501.jpg,metal,metal
+E,data/train/metal/768e82a576.jpg,metal,metal
+E,data/train/metal/77209e9514.jpg,metal,glass
+E,data/train/metal/78f2e06464.jpg,metal,glass
+E,data/train/metal/9dcd88c1b0.jpg,metal,metal
+E,data/train/metal/9fbddba715.jpg,metal,cardboard
+E,data/train/metal/ba6581aff8.jpg,metal,metal
+E,data/train/metal/bacdd4280a.jpg,metal,metal
+E,data/train/metal/c11cdb5aa8.jpg,metal,glass
+E,data/train/metal/e08f097415.jpg,metal,metal
+E,data/train/metal/eeb07859c0.jpg,metal,metal
+E,data/train/paper/01e76aaa64.jpg,paper,paper
+E,data/train/paper/02b5f553f6.jpg,paper,paper
+E,data/train/paper/1c6e82eeef.jpg,paper,paper
+E,data/train/paper/2466e9f0e4.jpg,paper,paper
+E,data/train/paper/25c5253bc5.jpg,paper,paper
+E,data/train/paper/332d4b77c6.jpg,paper,metal
+E,data/train/paper/3f9aa76254.jpg,paper,paper
+E,data/train/paper/4890198dbc.jpg,paper,paper
+E,data/train/paper/4b1b9f74b4.jpg,paper,cardboard
+E,data/train/paper/7ec5079bb0.jpg,paper,paper
+E,data/train/paper/826daa6fca.jpg,paper,paper
+E,data/train/paper/85858dc64f.jpg,paper,paper
+E,data/train/paper/9059547a65.jpg,paper,paper
+E,data/train/paper/90c57a74a2.jpg,paper,paper
+E,data/train/paper/ae5efa64ec.jpg,paper,paper
+E,data/train/paper/c0094a2a13.jpg,paper,paper
+E,data/train/paper/c90d33c83c.jpg,paper,paper
+E,data/train/paper/ef9f5a2a94.jpg,paper,paper
+E,data/train/paper/f0118bd88e.jpg,paper,paper
+E,data/train/paper/f50ac1fcc1.jpg,paper,paper
+E,data/train/plastic/184c6a0170.jpg,plastic,plastic
+E,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+E,data/train/plastic/3f83abceda.jpg,plastic,glass
+E,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+E,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+E,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+E,data/train/plastic/635771119c.jpg,plastic,paper
+E,data/train/plastic/680a8852b4.jpg,plastic,plastic
+E,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+E,data/train/plastic/9541b5611a.jpg,plastic,plastic
+E,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+E,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+E,data/train/plastic/a6f4e551ad.jpg,plastic,plastic
+E,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+E,data/train/plastic/d09a83576b.jpg,plastic,glass
+E,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+E,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+E,data/train/plastic/f79a040f67.jpg,plastic,plastic
+E,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+E,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+E flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+E flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+E flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,metal
+E flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+E flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+E flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+E flip-TTA,data/train/glass/083bab0297.jpg,glass,glass
+E flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+E flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+E flip-TTA,data/train/glass/3610260610.jpg,glass,plastic
+E flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+E flip-TTA,data/train/glass/3a753fc2da.jpg,glass,glass
+E flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+E flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+E flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+E flip-TTA,data/train/glass/66890e625d.jpg,glass,metal
+E flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+E flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+E flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+E flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+E flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+E flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+E flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+E flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+E flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+E flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+E flip-TTA,data/train/metal/21006aac6c.jpg,metal,metal
+E flip-TTA,data/train/metal/25ca7d174e.jpg,metal,plastic
+E flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+E flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+E flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,metal
+E flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+E flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+E flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+E flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+E flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+E flip-TTA,data/train/metal/77209e9514.jpg,metal,glass
+E flip-TTA,data/train/metal/78f2e06464.jpg,metal,glass
+E flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,glass
+E flip-TTA,data/train/metal/9fbddba715.jpg,metal,cardboard
+E flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+E flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+E flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,glass
+E flip-TTA,data/train/metal/e08f097415.jpg,metal,metal
+E flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+E flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+E flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+E flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+E flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+E flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+E flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+E flip-TTA,data/train/paper/3f9aa76254.jpg,paper,paper
+E flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+E flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,cardboard
+E flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,paper
+E flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+E flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+E flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+E flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+E flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,paper
+E flip-TTA,data/train/paper/c0094a2a13.jpg,paper,paper
+E flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+E flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,paper
+E flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+E flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+E flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,glass
+E flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/635771119c.jpg,plastic,glass
+E flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,metal
+E flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,glass
+E flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+E flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+B,data/train/cardboard/03488287fc.jpg,cardboard,paper
+B,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+B,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+B,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+B,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+B,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+B,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+B,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+B,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+B,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+B,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+B,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+B,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+B,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+B,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+B,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+B,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+B,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+B,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+B,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+B,data/train/glass/0354a7d42a.jpg,glass,glass
+B,data/train/glass/083bab0297.jpg,glass,glass
+B,data/train/glass/09aa575076.jpg,glass,glass
+B,data/train/glass/25eae2cbc1.jpg,glass,glass
+B,data/train/glass/3610260610.jpg,glass,plastic
+B,data/train/glass/3811148afc.jpg,glass,glass
+B,data/train/glass/3a753fc2da.jpg,glass,glass
+B,data/train/glass/415195bc1f.jpg,glass,glass
+B,data/train/glass/45d2e95c92.jpg,glass,glass
+B,data/train/glass/5f5eb430f8.jpg,glass,glass
+B,data/train/glass/66890e625d.jpg,glass,metal
+B,data/train/glass/6a822305d2.jpg,glass,metal
+B,data/train/glass/950a3772e7.jpg,glass,glass
+B,data/train/glass/9c0224cfdf.jpg,glass,glass
+B,data/train/glass/adbb2cd5ed.jpg,glass,glass
+B,data/train/glass/b8b2a95ebf.jpg,glass,glass
+B,data/train/glass/bb67911d5b.jpg,glass,glass
+B,data/train/glass/d18a751515.jpg,glass,glass
+B,data/train/glass/d87b36e45b.jpg,glass,glass
+B,data/train/glass/e15485a68c.jpg,glass,glass
+B,data/train/metal/1a81059357.jpg,metal,metal
+B,data/train/metal/21006aac6c.jpg,metal,metal
+B,data/train/metal/25ca7d174e.jpg,metal,plastic
+B,data/train/metal/279ed657b1.jpg,metal,metal
+B,data/train/metal/3a96730994.jpg,metal,glass
+B,data/train/metal/5b24a5d22b.jpg,metal,metal
+B,data/train/metal/5b647008ef.jpg,metal,metal
+B,data/train/metal/6655de329b.jpg,metal,metal
+B,data/train/metal/66ff9dd68c.jpg,metal,metal
+B,data/train/metal/6801fe9501.jpg,metal,metal
+B,data/train/metal/768e82a576.jpg,metal,metal
+B,data/train/metal/77209e9514.jpg,metal,glass
+B,data/train/metal/78f2e06464.jpg,metal,glass
+B,data/train/metal/9dcd88c1b0.jpg,metal,metal
+B,data/train/metal/9fbddba715.jpg,metal,cardboard
+B,data/train/metal/ba6581aff8.jpg,metal,metal
+B,data/train/metal/bacdd4280a.jpg,metal,metal
+B,data/train/metal/c11cdb5aa8.jpg,metal,glass
+B,data/train/metal/e08f097415.jpg,metal,metal
+B,data/train/metal/eeb07859c0.jpg,metal,metal
+B,data/train/paper/01e76aaa64.jpg,paper,paper
+B,data/train/paper/02b5f553f6.jpg,paper,paper
+B,data/train/paper/1c6e82eeef.jpg,paper,paper
+B,data/train/paper/2466e9f0e4.jpg,paper,paper
+B,data/train/paper/25c5253bc5.jpg,paper,paper
+B,data/train/paper/332d4b77c6.jpg,paper,metal
+B,data/train/paper/3f9aa76254.jpg,paper,paper
+B,data/train/paper/4890198dbc.jpg,paper,paper
+B,data/train/paper/4b1b9f74b4.jpg,paper,cardboard
+B,data/train/paper/7ec5079bb0.jpg,paper,paper
+B,data/train/paper/826daa6fca.jpg,paper,paper
+B,data/train/paper/85858dc64f.jpg,paper,paper
+B,data/train/paper/9059547a65.jpg,paper,paper
+B,data/train/paper/90c57a74a2.jpg,paper,paper
+B,data/train/paper/ae5efa64ec.jpg,paper,paper
+B,data/train/paper/c0094a2a13.jpg,paper,paper
+B,data/train/paper/c90d33c83c.jpg,paper,paper
+B,data/train/paper/ef9f5a2a94.jpg,paper,paper
+B,data/train/paper/f0118bd88e.jpg,paper,paper
+B,data/train/paper/f50ac1fcc1.jpg,paper,paper
+B,data/train/plastic/184c6a0170.jpg,plastic,plastic
+B,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+B,data/train/plastic/3f83abceda.jpg,plastic,plastic
+B,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+B,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+B,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+B,data/train/plastic/635771119c.jpg,plastic,paper
+B,data/train/plastic/680a8852b4.jpg,plastic,plastic
+B,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+B,data/train/plastic/9541b5611a.jpg,plastic,plastic
+B,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+B,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+B,data/train/plastic/a6f4e551ad.jpg,plastic,plastic
+B,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+B,data/train/plastic/d09a83576b.jpg,plastic,glass
+B,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+B,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+B,data/train/plastic/f79a040f67.jpg,plastic,plastic
+B,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+B,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+B flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+B flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+B flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+B flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+B flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+B flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+B flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+B flip-TTA,data/train/glass/083bab0297.jpg,glass,glass
+B flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+B flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+B flip-TTA,data/train/glass/3610260610.jpg,glass,plastic
+B flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+B flip-TTA,data/train/glass/3a753fc2da.jpg,glass,glass
+B flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+B flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+B flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+B flip-TTA,data/train/glass/66890e625d.jpg,glass,metal
+B flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+B flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+B flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+B flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+B flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+B flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+B flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+B flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+B flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+B flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+B flip-TTA,data/train/metal/21006aac6c.jpg,metal,metal
+B flip-TTA,data/train/metal/25ca7d174e.jpg,metal,plastic
+B flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+B flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+B flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,metal
+B flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+B flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+B flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+B flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+B flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+B flip-TTA,data/train/metal/77209e9514.jpg,metal,glass
+B flip-TTA,data/train/metal/78f2e06464.jpg,metal,glass
+B flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,metal
+B flip-TTA,data/train/metal/9fbddba715.jpg,metal,cardboard
+B flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+B flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+B flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,glass
+B flip-TTA,data/train/metal/e08f097415.jpg,metal,metal
+B flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+B flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+B flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+B flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+B flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+B flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+B flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+B flip-TTA,data/train/paper/3f9aa76254.jpg,paper,paper
+B flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+B flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,cardboard
+B flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,paper
+B flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+B flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+B flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+B flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+B flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,paper
+B flip-TTA,data/train/paper/c0094a2a13.jpg,paper,paper
+B flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+B flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,paper
+B flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+B flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+B flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,glass
+B flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/635771119c.jpg,plastic,paper
+B flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,glass
+B flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+B flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+M,data/train/cardboard/03488287fc.jpg,cardboard,paper
+M,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+M,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+M,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+M,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+M,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+M,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+M,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+M,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+M,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+M,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+M,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+M,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+M,data/train/cardboard/b5ae2a94d1.jpg,cardboard,cardboard
+M,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+M,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+M,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+M,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+M,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+M,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+M,data/train/glass/0354a7d42a.jpg,glass,glass
+M,data/train/glass/083bab0297.jpg,glass,glass
+M,data/train/glass/09aa575076.jpg,glass,glass
+M,data/train/glass/25eae2cbc1.jpg,glass,glass
+M,data/train/glass/3610260610.jpg,glass,glass
+M,data/train/glass/3811148afc.jpg,glass,glass
+M,data/train/glass/3a753fc2da.jpg,glass,plastic
+M,data/train/glass/415195bc1f.jpg,glass,glass
+M,data/train/glass/45d2e95c92.jpg,glass,glass
+M,data/train/glass/5f5eb430f8.jpg,glass,glass
+M,data/train/glass/66890e625d.jpg,glass,glass
+M,data/train/glass/6a822305d2.jpg,glass,metal
+M,data/train/glass/950a3772e7.jpg,glass,glass
+M,data/train/glass/9c0224cfdf.jpg,glass,glass
+M,data/train/glass/adbb2cd5ed.jpg,glass,glass
+M,data/train/glass/b8b2a95ebf.jpg,glass,glass
+M,data/train/glass/bb67911d5b.jpg,glass,glass
+M,data/train/glass/d18a751515.jpg,glass,glass
+M,data/train/glass/d87b36e45b.jpg,glass,glass
+M,data/train/glass/e15485a68c.jpg,glass,glass
+M,data/train/metal/1a81059357.jpg,metal,metal
+M,data/train/metal/21006aac6c.jpg,metal,metal
+M,data/train/metal/25ca7d174e.jpg,metal,metal
+M,data/train/metal/279ed657b1.jpg,metal,metal
+M,data/train/metal/3a96730994.jpg,metal,glass
+M,data/train/metal/5b24a5d22b.jpg,metal,plastic
+M,data/train/metal/5b647008ef.jpg,metal,metal
+M,data/train/metal/6655de329b.jpg,metal,metal
+M,data/train/metal/66ff9dd68c.jpg,metal,metal
+M,data/train/metal/6801fe9501.jpg,metal,metal
+M,data/train/metal/768e82a576.jpg,metal,metal
+M,data/train/metal/77209e9514.jpg,metal,metal
+M,data/train/metal/78f2e06464.jpg,metal,metal
+M,data/train/metal/9dcd88c1b0.jpg,metal,glass
+M,data/train/metal/9fbddba715.jpg,metal,plastic
+M,data/train/metal/ba6581aff8.jpg,metal,metal
+M,data/train/metal/bacdd4280a.jpg,metal,metal
+M,data/train/metal/c11cdb5aa8.jpg,metal,metal
+M,data/train/metal/e08f097415.jpg,metal,plastic
+M,data/train/metal/eeb07859c0.jpg,metal,metal
+M,data/train/paper/01e76aaa64.jpg,paper,paper
+M,data/train/paper/02b5f553f6.jpg,paper,paper
+M,data/train/paper/1c6e82eeef.jpg,paper,paper
+M,data/train/paper/2466e9f0e4.jpg,paper,paper
+M,data/train/paper/25c5253bc5.jpg,paper,paper
+M,data/train/paper/332d4b77c6.jpg,paper,metal
+M,data/train/paper/3f9aa76254.jpg,paper,cardboard
+M,data/train/paper/4890198dbc.jpg,paper,paper
+M,data/train/paper/4b1b9f74b4.jpg,paper,paper
+M,data/train/paper/7ec5079bb0.jpg,paper,paper
+M,data/train/paper/826daa6fca.jpg,paper,paper
+M,data/train/paper/85858dc64f.jpg,paper,paper
+M,data/train/paper/9059547a65.jpg,paper,paper
+M,data/train/paper/90c57a74a2.jpg,paper,paper
+M,data/train/paper/ae5efa64ec.jpg,paper,paper
+M,data/train/paper/c0094a2a13.jpg,paper,metal
+M,data/train/paper/c90d33c83c.jpg,paper,paper
+M,data/train/paper/ef9f5a2a94.jpg,paper,cardboard
+M,data/train/paper/f0118bd88e.jpg,paper,paper
+M,data/train/paper/f50ac1fcc1.jpg,paper,paper
+M,data/train/plastic/184c6a0170.jpg,plastic,glass
+M,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+M,data/train/plastic/3f83abceda.jpg,plastic,glass
+M,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+M,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+M,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+M,data/train/plastic/635771119c.jpg,plastic,paper
+M,data/train/plastic/680a8852b4.jpg,plastic,plastic
+M,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+M,data/train/plastic/9541b5611a.jpg,plastic,plastic
+M,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+M,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+M,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+M,data/train/plastic/c8f7b8a5df.jpg,plastic,glass
+M,data/train/plastic/d09a83576b.jpg,plastic,glass
+M,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+M,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+M,data/train/plastic/f79a040f67.jpg,plastic,plastic
+M,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+M,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+M flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+M flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,metal
+M flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+M flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+M flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+M flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+M flip-TTA,data/train/glass/083bab0297.jpg,glass,glass
+M flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+M flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+M flip-TTA,data/train/glass/3610260610.jpg,glass,glass
+M flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+M flip-TTA,data/train/glass/3a753fc2da.jpg,glass,plastic
+M flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+M flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+M flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+M flip-TTA,data/train/glass/66890e625d.jpg,glass,glass
+M flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+M flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+M flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+M flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+M flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+M flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+M flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+M flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+M flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+M flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+M flip-TTA,data/train/metal/21006aac6c.jpg,metal,metal
+M flip-TTA,data/train/metal/25ca7d174e.jpg,metal,metal
+M flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+M flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+M flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,plastic
+M flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+M flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+M flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+M flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+M flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+M flip-TTA,data/train/metal/77209e9514.jpg,metal,metal
+M flip-TTA,data/train/metal/78f2e06464.jpg,metal,metal
+M flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,glass
+M flip-TTA,data/train/metal/9fbddba715.jpg,metal,plastic
+M flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+M flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+M flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,metal
+M flip-TTA,data/train/metal/e08f097415.jpg,metal,plastic
+M flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+M flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+M flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+M flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+M flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+M flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+M flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+M flip-TTA,data/train/paper/3f9aa76254.jpg,paper,cardboard
+M flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+M flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,paper
+M flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,paper
+M flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+M flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+M flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+M flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+M flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,paper
+M flip-TTA,data/train/paper/c0094a2a13.jpg,paper,metal
+M flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+M flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,cardboard
+M flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+M flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+M flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,glass
+M flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+M flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,glass
+M flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+M flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+M flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+M flip-TTA,data/train/plastic/635771119c.jpg,plastic,glass
+M flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+M flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+M flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+M flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+M flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,glass
+M flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+M flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,glass
+M flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,glass
+M flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+M flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+M flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+M flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+M flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+R,data/train/cardboard/03488287fc.jpg,cardboard,paper
+R,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+R,data/train/cardboard/23e627f158.jpg,cardboard,paper
+R,data/train/cardboard/35c9b14402.jpg,cardboard,cardboard
+R,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+R,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+R,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+R,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+R,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+R,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+R,data/train/cardboard/89e3d72992.jpg,cardboard,metal
+R,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+R,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+R,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+R,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+R,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+R,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+R,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+R,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+R,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+R,data/train/glass/0354a7d42a.jpg,glass,glass
+R,data/train/glass/083bab0297.jpg,glass,metal
+R,data/train/glass/09aa575076.jpg,glass,glass
+R,data/train/glass/25eae2cbc1.jpg,glass,glass
+R,data/train/glass/3610260610.jpg,glass,plastic
+R,data/train/glass/3811148afc.jpg,glass,glass
+R,data/train/glass/3a753fc2da.jpg,glass,plastic
+R,data/train/glass/415195bc1f.jpg,glass,glass
+R,data/train/glass/45d2e95c92.jpg,glass,glass
+R,data/train/glass/5f5eb430f8.jpg,glass,glass
+R,data/train/glass/66890e625d.jpg,glass,paper
+R,data/train/glass/6a822305d2.jpg,glass,metal
+R,data/train/glass/950a3772e7.jpg,glass,glass
+R,data/train/glass/9c0224cfdf.jpg,glass,glass
+R,data/train/glass/adbb2cd5ed.jpg,glass,glass
+R,data/train/glass/b8b2a95ebf.jpg,glass,glass
+R,data/train/glass/bb67911d5b.jpg,glass,glass
+R,data/train/glass/d18a751515.jpg,glass,glass
+R,data/train/glass/d87b36e45b.jpg,glass,glass
+R,data/train/glass/e15485a68c.jpg,glass,glass
+R,data/train/metal/1a81059357.jpg,metal,metal
+R,data/train/metal/21006aac6c.jpg,metal,plastic
+R,data/train/metal/25ca7d174e.jpg,metal,metal
+R,data/train/metal/279ed657b1.jpg,metal,metal
+R,data/train/metal/3a96730994.jpg,metal,glass
+R,data/train/metal/5b24a5d22b.jpg,metal,metal
+R,data/train/metal/5b647008ef.jpg,metal,metal
+R,data/train/metal/6655de329b.jpg,metal,metal
+R,data/train/metal/66ff9dd68c.jpg,metal,metal
+R,data/train/metal/6801fe9501.jpg,metal,metal
+R,data/train/metal/768e82a576.jpg,metal,metal
+R,data/train/metal/77209e9514.jpg,metal,glass
+R,data/train/metal/78f2e06464.jpg,metal,metal
+R,data/train/metal/9dcd88c1b0.jpg,metal,metal
+R,data/train/metal/9fbddba715.jpg,metal,plastic
+R,data/train/metal/ba6581aff8.jpg,metal,metal
+R,data/train/metal/bacdd4280a.jpg,metal,metal
+R,data/train/metal/c11cdb5aa8.jpg,metal,metal
+R,data/train/metal/e08f097415.jpg,metal,metal
+R,data/train/metal/eeb07859c0.jpg,metal,metal
+R,data/train/paper/01e76aaa64.jpg,paper,paper
+R,data/train/paper/02b5f553f6.jpg,paper,paper
+R,data/train/paper/1c6e82eeef.jpg,paper,paper
+R,data/train/paper/2466e9f0e4.jpg,paper,paper
+R,data/train/paper/25c5253bc5.jpg,paper,paper
+R,data/train/paper/332d4b77c6.jpg,paper,metal
+R,data/train/paper/3f9aa76254.jpg,paper,cardboard
+R,data/train/paper/4890198dbc.jpg,paper,paper
+R,data/train/paper/4b1b9f74b4.jpg,paper,paper
+R,data/train/paper/7ec5079bb0.jpg,paper,cardboard
+R,data/train/paper/826daa6fca.jpg,paper,paper
+R,data/train/paper/85858dc64f.jpg,paper,paper
+R,data/train/paper/9059547a65.jpg,paper,paper
+R,data/train/paper/90c57a74a2.jpg,paper,paper
+R,data/train/paper/ae5efa64ec.jpg,paper,cardboard
+R,data/train/paper/c0094a2a13.jpg,paper,cardboard
+R,data/train/paper/c90d33c83c.jpg,paper,paper
+R,data/train/paper/ef9f5a2a94.jpg,paper,paper
+R,data/train/paper/f0118bd88e.jpg,paper,paper
+R,data/train/paper/f50ac1fcc1.jpg,paper,paper
+R,data/train/plastic/184c6a0170.jpg,plastic,glass
+R,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+R,data/train/plastic/3f83abceda.jpg,plastic,glass
+R,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+R,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+R,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+R,data/train/plastic/635771119c.jpg,plastic,paper
+R,data/train/plastic/680a8852b4.jpg,plastic,metal
+R,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+R,data/train/plastic/9541b5611a.jpg,plastic,plastic
+R,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+R,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+R,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+R,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+R,data/train/plastic/d09a83576b.jpg,plastic,plastic
+R,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+R,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+R,data/train/plastic/f79a040f67.jpg,plastic,plastic
+R,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+R,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+R flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+R flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,paper
+R flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+R flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,metal
+R flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+R flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+R flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+R flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+R flip-TTA,data/train/glass/083bab0297.jpg,glass,metal
+R flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+R flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+R flip-TTA,data/train/glass/3610260610.jpg,glass,plastic
+R flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+R flip-TTA,data/train/glass/3a753fc2da.jpg,glass,plastic
+R flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+R flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+R flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+R flip-TTA,data/train/glass/66890e625d.jpg,glass,paper
+R flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+R flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+R flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+R flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+R flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+R flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+R flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+R flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+R flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+R flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+R flip-TTA,data/train/metal/21006aac6c.jpg,metal,plastic
+R flip-TTA,data/train/metal/25ca7d174e.jpg,metal,metal
+R flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+R flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+R flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,metal
+R flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+R flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+R flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+R flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+R flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+R flip-TTA,data/train/metal/77209e9514.jpg,metal,glass
+R flip-TTA,data/train/metal/78f2e06464.jpg,metal,metal
+R flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,metal
+R flip-TTA,data/train/metal/9fbddba715.jpg,metal,plastic
+R flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+R flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+R flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,metal
+R flip-TTA,data/train/metal/e08f097415.jpg,metal,metal
+R flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+R flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+R flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+R flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+R flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+R flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+R flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+R flip-TTA,data/train/paper/3f9aa76254.jpg,paper,cardboard
+R flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+R flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,paper
+R flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,cardboard
+R flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+R flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+R flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+R flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+R flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,cardboard
+R flip-TTA,data/train/paper/c0094a2a13.jpg,paper,cardboard
+R flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+R flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,paper
+R flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+R flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+R flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,glass
+R flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/635771119c.jpg,plastic,paper
+R flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+R flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+R flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+E+B,data/train/cardboard/03488287fc.jpg,cardboard,paper
+E+B,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+E+B,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+E+B,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+E+B,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+E+B,data/train/cardboard/64b82b7ed6.jpg,cardboard,metal
+E+B,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+E+B,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+E+B,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+E+B,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+E+B,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+E+B,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+E+B,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+E+B,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+E+B,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+E+B,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+E+B,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+E+B,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+E+B,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+E+B,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+E+B,data/train/glass/0354a7d42a.jpg,glass,glass
+E+B,data/train/glass/083bab0297.jpg,glass,glass
+E+B,data/train/glass/09aa575076.jpg,glass,glass
+E+B,data/train/glass/25eae2cbc1.jpg,glass,glass
+E+B,data/train/glass/3610260610.jpg,glass,plastic
+E+B,data/train/glass/3811148afc.jpg,glass,glass
+E+B,data/train/glass/3a753fc2da.jpg,glass,glass
+E+B,data/train/glass/415195bc1f.jpg,glass,glass
+E+B,data/train/glass/45d2e95c92.jpg,glass,glass
+E+B,data/train/glass/5f5eb430f8.jpg,glass,glass
+E+B,data/train/glass/66890e625d.jpg,glass,metal
+E+B,data/train/glass/6a822305d2.jpg,glass,metal
+E+B,data/train/glass/950a3772e7.jpg,glass,glass
+E+B,data/train/glass/9c0224cfdf.jpg,glass,glass
+E+B,data/train/glass/adbb2cd5ed.jpg,glass,glass
+E+B,data/train/glass/b8b2a95ebf.jpg,glass,glass
+E+B,data/train/glass/bb67911d5b.jpg,glass,glass
+E+B,data/train/glass/d18a751515.jpg,glass,glass
+E+B,data/train/glass/d87b36e45b.jpg,glass,glass
+E+B,data/train/glass/e15485a68c.jpg,glass,glass
+E+B,data/train/metal/1a81059357.jpg,metal,metal
+E+B,data/train/metal/21006aac6c.jpg,metal,metal
+E+B,data/train/metal/25ca7d174e.jpg,metal,plastic
+E+B,data/train/metal/279ed657b1.jpg,metal,metal
+E+B,data/train/metal/3a96730994.jpg,metal,glass
+E+B,data/train/metal/5b24a5d22b.jpg,metal,metal
+E+B,data/train/metal/5b647008ef.jpg,metal,metal
+E+B,data/train/metal/6655de329b.jpg,metal,metal
+E+B,data/train/metal/66ff9dd68c.jpg,metal,metal
+E+B,data/train/metal/6801fe9501.jpg,metal,metal
+E+B,data/train/metal/768e82a576.jpg,metal,metal
+E+B,data/train/metal/77209e9514.jpg,metal,glass
+E+B,data/train/metal/78f2e06464.jpg,metal,glass
+E+B,data/train/metal/9dcd88c1b0.jpg,metal,metal
+E+B,data/train/metal/9fbddba715.jpg,metal,cardboard
+E+B,data/train/metal/ba6581aff8.jpg,metal,metal
+E+B,data/train/metal/bacdd4280a.jpg,metal,metal
+E+B,data/train/metal/c11cdb5aa8.jpg,metal,glass
+E+B,data/train/metal/e08f097415.jpg,metal,metal
+E+B,data/train/metal/eeb07859c0.jpg,metal,metal
+E+B,data/train/paper/01e76aaa64.jpg,paper,paper
+E+B,data/train/paper/02b5f553f6.jpg,paper,paper
+E+B,data/train/paper/1c6e82eeef.jpg,paper,paper
+E+B,data/train/paper/2466e9f0e4.jpg,paper,paper
+E+B,data/train/paper/25c5253bc5.jpg,paper,paper
+E+B,data/train/paper/332d4b77c6.jpg,paper,metal
+E+B,data/train/paper/3f9aa76254.jpg,paper,paper
+E+B,data/train/paper/4890198dbc.jpg,paper,paper
+E+B,data/train/paper/4b1b9f74b4.jpg,paper,cardboard
+E+B,data/train/paper/7ec5079bb0.jpg,paper,paper
+E+B,data/train/paper/826daa6fca.jpg,paper,paper
+E+B,data/train/paper/85858dc64f.jpg,paper,paper
+E+B,data/train/paper/9059547a65.jpg,paper,paper
+E+B,data/train/paper/90c57a74a2.jpg,paper,paper
+E+B,data/train/paper/ae5efa64ec.jpg,paper,paper
+E+B,data/train/paper/c0094a2a13.jpg,paper,paper
+E+B,data/train/paper/c90d33c83c.jpg,paper,paper
+E+B,data/train/paper/ef9f5a2a94.jpg,paper,paper
+E+B,data/train/paper/f0118bd88e.jpg,paper,paper
+E+B,data/train/paper/f50ac1fcc1.jpg,paper,paper
+E+B,data/train/plastic/184c6a0170.jpg,plastic,plastic
+E+B,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+E+B,data/train/plastic/3f83abceda.jpg,plastic,glass
+E+B,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+E+B,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+E+B,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+E+B,data/train/plastic/635771119c.jpg,plastic,paper
+E+B,data/train/plastic/680a8852b4.jpg,plastic,plastic
+E+B,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+E+B,data/train/plastic/9541b5611a.jpg,plastic,plastic
+E+B,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+E+B,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+E+B,data/train/plastic/a6f4e551ad.jpg,plastic,plastic
+E+B,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+E+B,data/train/plastic/d09a83576b.jpg,plastic,glass
+E+B,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+E+B,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+E+B,data/train/plastic/f79a040f67.jpg,plastic,plastic
+E+B,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+E+B,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+E+B flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+E+B flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+E+B flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,metal
+E+B flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+E+B flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+E+B flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+E+B flip-TTA,data/train/glass/083bab0297.jpg,glass,glass
+E+B flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+E+B flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+E+B flip-TTA,data/train/glass/3610260610.jpg,glass,plastic
+E+B flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+E+B flip-TTA,data/train/glass/3a753fc2da.jpg,glass,glass
+E+B flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+E+B flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+E+B flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+E+B flip-TTA,data/train/glass/66890e625d.jpg,glass,metal
+E+B flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+E+B flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+E+B flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+E+B flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+E+B flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+E+B flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+E+B flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+E+B flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+E+B flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+E+B flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+E+B flip-TTA,data/train/metal/21006aac6c.jpg,metal,metal
+E+B flip-TTA,data/train/metal/25ca7d174e.jpg,metal,plastic
+E+B flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+E+B flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+E+B flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,metal
+E+B flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+E+B flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+E+B flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+E+B flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+E+B flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+E+B flip-TTA,data/train/metal/77209e9514.jpg,metal,glass
+E+B flip-TTA,data/train/metal/78f2e06464.jpg,metal,glass
+E+B flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,metal
+E+B flip-TTA,data/train/metal/9fbddba715.jpg,metal,cardboard
+E+B flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+E+B flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+E+B flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,glass
+E+B flip-TTA,data/train/metal/e08f097415.jpg,metal,metal
+E+B flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+E+B flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+E+B flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+E+B flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+E+B flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+E+B flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+E+B flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+E+B flip-TTA,data/train/paper/3f9aa76254.jpg,paper,paper
+E+B flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+E+B flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,cardboard
+E+B flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,paper
+E+B flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+E+B flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+E+B flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+E+B flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+E+B flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,paper
+E+B flip-TTA,data/train/paper/c0094a2a13.jpg,paper,paper
+E+B flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+E+B flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,paper
+E+B flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+E+B flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+E+B flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,glass
+E+B flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/635771119c.jpg,plastic,paper
+E+B flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,glass
+E+B flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+E+B flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+E+M,data/train/cardboard/03488287fc.jpg,cardboard,paper
+E+M,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+E+M,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+E+M,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+E+M,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+E+M,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+E+M,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+E+M,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+E+M,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+E+M,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+E+M,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+E+M,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+E+M,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+E+M,data/train/cardboard/b5ae2a94d1.jpg,cardboard,cardboard
+E+M,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+E+M,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+E+M,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+E+M,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+E+M,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+E+M,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+E+M,data/train/glass/0354a7d42a.jpg,glass,glass
+E+M,data/train/glass/083bab0297.jpg,glass,glass
+E+M,data/train/glass/09aa575076.jpg,glass,glass
+E+M,data/train/glass/25eae2cbc1.jpg,glass,glass
+E+M,data/train/glass/3610260610.jpg,glass,glass
+E+M,data/train/glass/3811148afc.jpg,glass,glass
+E+M,data/train/glass/3a753fc2da.jpg,glass,plastic
+E+M,data/train/glass/415195bc1f.jpg,glass,glass
+E+M,data/train/glass/45d2e95c92.jpg,glass,glass
+E+M,data/train/glass/5f5eb430f8.jpg,glass,glass
+E+M,data/train/glass/66890e625d.jpg,glass,glass
+E+M,data/train/glass/6a822305d2.jpg,glass,metal
+E+M,data/train/glass/950a3772e7.jpg,glass,glass
+E+M,data/train/glass/9c0224cfdf.jpg,glass,glass
+E+M,data/train/glass/adbb2cd5ed.jpg,glass,glass
+E+M,data/train/glass/b8b2a95ebf.jpg,glass,glass
+E+M,data/train/glass/bb67911d5b.jpg,glass,glass
+E+M,data/train/glass/d18a751515.jpg,glass,glass
+E+M,data/train/glass/d87b36e45b.jpg,glass,glass
+E+M,data/train/glass/e15485a68c.jpg,glass,glass
+E+M,data/train/metal/1a81059357.jpg,metal,metal
+E+M,data/train/metal/21006aac6c.jpg,metal,metal
+E+M,data/train/metal/25ca7d174e.jpg,metal,metal
+E+M,data/train/metal/279ed657b1.jpg,metal,metal
+E+M,data/train/metal/3a96730994.jpg,metal,glass
+E+M,data/train/metal/5b24a5d22b.jpg,metal,plastic
+E+M,data/train/metal/5b647008ef.jpg,metal,metal
+E+M,data/train/metal/6655de329b.jpg,metal,metal
+E+M,data/train/metal/66ff9dd68c.jpg,metal,metal
+E+M,data/train/metal/6801fe9501.jpg,metal,metal
+E+M,data/train/metal/768e82a576.jpg,metal,metal
+E+M,data/train/metal/77209e9514.jpg,metal,metal
+E+M,data/train/metal/78f2e06464.jpg,metal,metal
+E+M,data/train/metal/9dcd88c1b0.jpg,metal,glass
+E+M,data/train/metal/9fbddba715.jpg,metal,plastic
+E+M,data/train/metal/ba6581aff8.jpg,metal,metal
+E+M,data/train/metal/bacdd4280a.jpg,metal,metal
+E+M,data/train/metal/c11cdb5aa8.jpg,metal,metal
+E+M,data/train/metal/e08f097415.jpg,metal,plastic
+E+M,data/train/metal/eeb07859c0.jpg,metal,metal
+E+M,data/train/paper/01e76aaa64.jpg,paper,paper
+E+M,data/train/paper/02b5f553f6.jpg,paper,paper
+E+M,data/train/paper/1c6e82eeef.jpg,paper,paper
+E+M,data/train/paper/2466e9f0e4.jpg,paper,paper
+E+M,data/train/paper/25c5253bc5.jpg,paper,paper
+E+M,data/train/paper/332d4b77c6.jpg,paper,metal
+E+M,data/train/paper/3f9aa76254.jpg,paper,cardboard
+E+M,data/train/paper/4890198dbc.jpg,paper,paper
+E+M,data/train/paper/4b1b9f74b4.jpg,paper,paper
+E+M,data/train/paper/7ec5079bb0.jpg,paper,paper
+E+M,data/train/paper/826daa6fca.jpg,paper,paper
+E+M,data/train/paper/85858dc64f.jpg,paper,paper
+E+M,data/train/paper/9059547a65.jpg,paper,paper
+E+M,data/train/paper/90c57a74a2.jpg,paper,paper
+E+M,data/train/paper/ae5efa64ec.jpg,paper,paper
+E+M,data/train/paper/c0094a2a13.jpg,paper,metal
+E+M,data/train/paper/c90d33c83c.jpg,paper,paper
+E+M,data/train/paper/ef9f5a2a94.jpg,paper,paper
+E+M,data/train/paper/f0118bd88e.jpg,paper,paper
+E+M,data/train/paper/f50ac1fcc1.jpg,paper,paper
+E+M,data/train/plastic/184c6a0170.jpg,plastic,glass
+E+M,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+E+M,data/train/plastic/3f83abceda.jpg,plastic,glass
+E+M,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+E+M,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+E+M,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+E+M,data/train/plastic/635771119c.jpg,plastic,paper
+E+M,data/train/plastic/680a8852b4.jpg,plastic,plastic
+E+M,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+E+M,data/train/plastic/9541b5611a.jpg,plastic,plastic
+E+M,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+E+M,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+E+M,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+E+M,data/train/plastic/c8f7b8a5df.jpg,plastic,glass
+E+M,data/train/plastic/d09a83576b.jpg,plastic,glass
+E+M,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+E+M,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+E+M,data/train/plastic/f79a040f67.jpg,plastic,plastic
+E+M,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+E+M,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+E+M flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+E+M flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+E+M flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+E+M flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+E+M flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+E+M flip-TTA,data/train/glass/083bab0297.jpg,glass,glass
+E+M flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+E+M flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+E+M flip-TTA,data/train/glass/3610260610.jpg,glass,glass
+E+M flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+E+M flip-TTA,data/train/glass/3a753fc2da.jpg,glass,plastic
+E+M flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+E+M flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+E+M flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+E+M flip-TTA,data/train/glass/66890e625d.jpg,glass,glass
+E+M flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+E+M flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+E+M flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+E+M flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+E+M flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+E+M flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+E+M flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+E+M flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+E+M flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+E+M flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+E+M flip-TTA,data/train/metal/21006aac6c.jpg,metal,metal
+E+M flip-TTA,data/train/metal/25ca7d174e.jpg,metal,metal
+E+M flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+E+M flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+E+M flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,plastic
+E+M flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+E+M flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+E+M flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+E+M flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+E+M flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+E+M flip-TTA,data/train/metal/77209e9514.jpg,metal,metal
+E+M flip-TTA,data/train/metal/78f2e06464.jpg,metal,metal
+E+M flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,glass
+E+M flip-TTA,data/train/metal/9fbddba715.jpg,metal,plastic
+E+M flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+E+M flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+E+M flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,metal
+E+M flip-TTA,data/train/metal/e08f097415.jpg,metal,plastic
+E+M flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+E+M flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+E+M flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+E+M flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+E+M flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+E+M flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+E+M flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+E+M flip-TTA,data/train/paper/3f9aa76254.jpg,paper,cardboard
+E+M flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+E+M flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,paper
+E+M flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,paper
+E+M flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+E+M flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+E+M flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+E+M flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+E+M flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,paper
+E+M flip-TTA,data/train/paper/c0094a2a13.jpg,paper,metal
+E+M flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+E+M flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,paper
+E+M flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+E+M flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+E+M flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,glass
+E+M flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+E+M flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,glass
+E+M flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+E+M flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+E+M flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+E+M flip-TTA,data/train/plastic/635771119c.jpg,plastic,glass
+E+M flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+E+M flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+E+M flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+E+M flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+E+M flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,glass
+E+M flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+E+M flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,glass
+E+M flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,glass
+E+M flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+E+M flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+E+M flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+E+M flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+E+M flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+E+R,data/train/cardboard/03488287fc.jpg,cardboard,paper
+E+R,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+E+R,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+E+R,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+E+R,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+E+R,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+E+R,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+E+R,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+E+R,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+E+R,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+E+R,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+E+R,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+E+R,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+E+R,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+E+R,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+E+R,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+E+R,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+E+R,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+E+R,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+E+R,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+E+R,data/train/glass/0354a7d42a.jpg,glass,glass
+E+R,data/train/glass/083bab0297.jpg,glass,metal
+E+R,data/train/glass/09aa575076.jpg,glass,glass
+E+R,data/train/glass/25eae2cbc1.jpg,glass,glass
+E+R,data/train/glass/3610260610.jpg,glass,plastic
+E+R,data/train/glass/3811148afc.jpg,glass,glass
+E+R,data/train/glass/3a753fc2da.jpg,glass,plastic
+E+R,data/train/glass/415195bc1f.jpg,glass,glass
+E+R,data/train/glass/45d2e95c92.jpg,glass,glass
+E+R,data/train/glass/5f5eb430f8.jpg,glass,glass
+E+R,data/train/glass/66890e625d.jpg,glass,paper
+E+R,data/train/glass/6a822305d2.jpg,glass,metal
+E+R,data/train/glass/950a3772e7.jpg,glass,glass
+E+R,data/train/glass/9c0224cfdf.jpg,glass,glass
+E+R,data/train/glass/adbb2cd5ed.jpg,glass,glass
+E+R,data/train/glass/b8b2a95ebf.jpg,glass,glass
+E+R,data/train/glass/bb67911d5b.jpg,glass,glass
+E+R,data/train/glass/d18a751515.jpg,glass,glass
+E+R,data/train/glass/d87b36e45b.jpg,glass,glass
+E+R,data/train/glass/e15485a68c.jpg,glass,glass
+E+R,data/train/metal/1a81059357.jpg,metal,metal
+E+R,data/train/metal/21006aac6c.jpg,metal,metal
+E+R,data/train/metal/25ca7d174e.jpg,metal,metal
+E+R,data/train/metal/279ed657b1.jpg,metal,metal
+E+R,data/train/metal/3a96730994.jpg,metal,glass
+E+R,data/train/metal/5b24a5d22b.jpg,metal,metal
+E+R,data/train/metal/5b647008ef.jpg,metal,metal
+E+R,data/train/metal/6655de329b.jpg,metal,metal
+E+R,data/train/metal/66ff9dd68c.jpg,metal,metal
+E+R,data/train/metal/6801fe9501.jpg,metal,metal
+E+R,data/train/metal/768e82a576.jpg,metal,metal
+E+R,data/train/metal/77209e9514.jpg,metal,glass
+E+R,data/train/metal/78f2e06464.jpg,metal,metal
+E+R,data/train/metal/9dcd88c1b0.jpg,metal,metal
+E+R,data/train/metal/9fbddba715.jpg,metal,cardboard
+E+R,data/train/metal/ba6581aff8.jpg,metal,metal
+E+R,data/train/metal/bacdd4280a.jpg,metal,metal
+E+R,data/train/metal/c11cdb5aa8.jpg,metal,metal
+E+R,data/train/metal/e08f097415.jpg,metal,metal
+E+R,data/train/metal/eeb07859c0.jpg,metal,metal
+E+R,data/train/paper/01e76aaa64.jpg,paper,paper
+E+R,data/train/paper/02b5f553f6.jpg,paper,paper
+E+R,data/train/paper/1c6e82eeef.jpg,paper,paper
+E+R,data/train/paper/2466e9f0e4.jpg,paper,paper
+E+R,data/train/paper/25c5253bc5.jpg,paper,paper
+E+R,data/train/paper/332d4b77c6.jpg,paper,metal
+E+R,data/train/paper/3f9aa76254.jpg,paper,paper
+E+R,data/train/paper/4890198dbc.jpg,paper,paper
+E+R,data/train/paper/4b1b9f74b4.jpg,paper,paper
+E+R,data/train/paper/7ec5079bb0.jpg,paper,paper
+E+R,data/train/paper/826daa6fca.jpg,paper,paper
+E+R,data/train/paper/85858dc64f.jpg,paper,paper
+E+R,data/train/paper/9059547a65.jpg,paper,paper
+E+R,data/train/paper/90c57a74a2.jpg,paper,paper
+E+R,data/train/paper/ae5efa64ec.jpg,paper,paper
+E+R,data/train/paper/c0094a2a13.jpg,paper,cardboard
+E+R,data/train/paper/c90d33c83c.jpg,paper,paper
+E+R,data/train/paper/ef9f5a2a94.jpg,paper,paper
+E+R,data/train/paper/f0118bd88e.jpg,paper,paper
+E+R,data/train/paper/f50ac1fcc1.jpg,paper,paper
+E+R,data/train/plastic/184c6a0170.jpg,plastic,plastic
+E+R,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+E+R,data/train/plastic/3f83abceda.jpg,plastic,glass
+E+R,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+E+R,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+E+R,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+E+R,data/train/plastic/635771119c.jpg,plastic,paper
+E+R,data/train/plastic/680a8852b4.jpg,plastic,plastic
+E+R,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+E+R,data/train/plastic/9541b5611a.jpg,plastic,plastic
+E+R,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+E+R,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+E+R,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+E+R,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+E+R,data/train/plastic/d09a83576b.jpg,plastic,glass
+E+R,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+E+R,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+E+R,data/train/plastic/f79a040f67.jpg,plastic,plastic
+E+R,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+E+R,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+E+R flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+E+R flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+E+R flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+E+R flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+E+R flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+E+R flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+E+R flip-TTA,data/train/glass/083bab0297.jpg,glass,metal
+E+R flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+E+R flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+E+R flip-TTA,data/train/glass/3610260610.jpg,glass,plastic
+E+R flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+E+R flip-TTA,data/train/glass/3a753fc2da.jpg,glass,plastic
+E+R flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+E+R flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+E+R flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+E+R flip-TTA,data/train/glass/66890e625d.jpg,glass,metal
+E+R flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+E+R flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+E+R flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+E+R flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+E+R flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+E+R flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+E+R flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+E+R flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+E+R flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+E+R flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+E+R flip-TTA,data/train/metal/21006aac6c.jpg,metal,metal
+E+R flip-TTA,data/train/metal/25ca7d174e.jpg,metal,metal
+E+R flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+E+R flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+E+R flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,metal
+E+R flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+E+R flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+E+R flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+E+R flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+E+R flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+E+R flip-TTA,data/train/metal/77209e9514.jpg,metal,glass
+E+R flip-TTA,data/train/metal/78f2e06464.jpg,metal,metal
+E+R flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,metal
+E+R flip-TTA,data/train/metal/9fbddba715.jpg,metal,cardboard
+E+R flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+E+R flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+E+R flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,glass
+E+R flip-TTA,data/train/metal/e08f097415.jpg,metal,metal
+E+R flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+E+R flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+E+R flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+E+R flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+E+R flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+E+R flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+E+R flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+E+R flip-TTA,data/train/paper/3f9aa76254.jpg,paper,paper
+E+R flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+E+R flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,paper
+E+R flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,paper
+E+R flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+E+R flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+E+R flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+E+R flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+E+R flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,paper
+E+R flip-TTA,data/train/paper/c0094a2a13.jpg,paper,cardboard
+E+R flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+E+R flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,paper
+E+R flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+E+R flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+E+R flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,glass
+E+R flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,glass
+E+R flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/635771119c.jpg,plastic,paper
+E+R flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+E+R flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,glass
+E+R flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+E+R flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+B+M,data/train/cardboard/03488287fc.jpg,cardboard,paper
+B+M,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+B+M,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+B+M,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+B+M,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+B+M,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+B+M,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+B+M,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+B+M,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+B+M,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+B+M,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+B+M,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+B+M,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+B+M,data/train/cardboard/b5ae2a94d1.jpg,cardboard,cardboard
+B+M,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+B+M,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+B+M,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+B+M,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+B+M,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+B+M,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+B+M,data/train/glass/0354a7d42a.jpg,glass,glass
+B+M,data/train/glass/083bab0297.jpg,glass,glass
+B+M,data/train/glass/09aa575076.jpg,glass,glass
+B+M,data/train/glass/25eae2cbc1.jpg,glass,glass
+B+M,data/train/glass/3610260610.jpg,glass,glass
+B+M,data/train/glass/3811148afc.jpg,glass,glass
+B+M,data/train/glass/3a753fc2da.jpg,glass,plastic
+B+M,data/train/glass/415195bc1f.jpg,glass,glass
+B+M,data/train/glass/45d2e95c92.jpg,glass,glass
+B+M,data/train/glass/5f5eb430f8.jpg,glass,glass
+B+M,data/train/glass/66890e625d.jpg,glass,glass
+B+M,data/train/glass/6a822305d2.jpg,glass,metal
+B+M,data/train/glass/950a3772e7.jpg,glass,glass
+B+M,data/train/glass/9c0224cfdf.jpg,glass,glass
+B+M,data/train/glass/adbb2cd5ed.jpg,glass,glass
+B+M,data/train/glass/b8b2a95ebf.jpg,glass,glass
+B+M,data/train/glass/bb67911d5b.jpg,glass,glass
+B+M,data/train/glass/d18a751515.jpg,glass,glass
+B+M,data/train/glass/d87b36e45b.jpg,glass,glass
+B+M,data/train/glass/e15485a68c.jpg,glass,glass
+B+M,data/train/metal/1a81059357.jpg,metal,metal
+B+M,data/train/metal/21006aac6c.jpg,metal,metal
+B+M,data/train/metal/25ca7d174e.jpg,metal,metal
+B+M,data/train/metal/279ed657b1.jpg,metal,metal
+B+M,data/train/metal/3a96730994.jpg,metal,glass
+B+M,data/train/metal/5b24a5d22b.jpg,metal,plastic
+B+M,data/train/metal/5b647008ef.jpg,metal,metal
+B+M,data/train/metal/6655de329b.jpg,metal,metal
+B+M,data/train/metal/66ff9dd68c.jpg,metal,metal
+B+M,data/train/metal/6801fe9501.jpg,metal,metal
+B+M,data/train/metal/768e82a576.jpg,metal,metal
+B+M,data/train/metal/77209e9514.jpg,metal,metal
+B+M,data/train/metal/78f2e06464.jpg,metal,metal
+B+M,data/train/metal/9dcd88c1b0.jpg,metal,glass
+B+M,data/train/metal/9fbddba715.jpg,metal,cardboard
+B+M,data/train/metal/ba6581aff8.jpg,metal,metal
+B+M,data/train/metal/bacdd4280a.jpg,metal,metal
+B+M,data/train/metal/c11cdb5aa8.jpg,metal,metal
+B+M,data/train/metal/e08f097415.jpg,metal,plastic
+B+M,data/train/metal/eeb07859c0.jpg,metal,metal
+B+M,data/train/paper/01e76aaa64.jpg,paper,paper
+B+M,data/train/paper/02b5f553f6.jpg,paper,paper
+B+M,data/train/paper/1c6e82eeef.jpg,paper,paper
+B+M,data/train/paper/2466e9f0e4.jpg,paper,paper
+B+M,data/train/paper/25c5253bc5.jpg,paper,paper
+B+M,data/train/paper/332d4b77c6.jpg,paper,metal
+B+M,data/train/paper/3f9aa76254.jpg,paper,cardboard
+B+M,data/train/paper/4890198dbc.jpg,paper,paper
+B+M,data/train/paper/4b1b9f74b4.jpg,paper,cardboard
+B+M,data/train/paper/7ec5079bb0.jpg,paper,paper
+B+M,data/train/paper/826daa6fca.jpg,paper,paper
+B+M,data/train/paper/85858dc64f.jpg,paper,paper
+B+M,data/train/paper/9059547a65.jpg,paper,paper
+B+M,data/train/paper/90c57a74a2.jpg,paper,paper
+B+M,data/train/paper/ae5efa64ec.jpg,paper,paper
+B+M,data/train/paper/c0094a2a13.jpg,paper,metal
+B+M,data/train/paper/c90d33c83c.jpg,paper,paper
+B+M,data/train/paper/ef9f5a2a94.jpg,paper,paper
+B+M,data/train/paper/f0118bd88e.jpg,paper,paper
+B+M,data/train/paper/f50ac1fcc1.jpg,paper,paper
+B+M,data/train/plastic/184c6a0170.jpg,plastic,glass
+B+M,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+B+M,data/train/plastic/3f83abceda.jpg,plastic,glass
+B+M,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+B+M,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+B+M,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+B+M,data/train/plastic/635771119c.jpg,plastic,paper
+B+M,data/train/plastic/680a8852b4.jpg,plastic,plastic
+B+M,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+B+M,data/train/plastic/9541b5611a.jpg,plastic,plastic
+B+M,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+B+M,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+B+M,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+B+M,data/train/plastic/c8f7b8a5df.jpg,plastic,glass
+B+M,data/train/plastic/d09a83576b.jpg,plastic,glass
+B+M,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+B+M,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+B+M,data/train/plastic/f79a040f67.jpg,plastic,plastic
+B+M,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+B+M,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+B+M flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+B+M flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+B+M flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+B+M flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+B+M flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+B+M flip-TTA,data/train/glass/083bab0297.jpg,glass,glass
+B+M flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+B+M flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+B+M flip-TTA,data/train/glass/3610260610.jpg,glass,glass
+B+M flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+B+M flip-TTA,data/train/glass/3a753fc2da.jpg,glass,plastic
+B+M flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+B+M flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+B+M flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+B+M flip-TTA,data/train/glass/66890e625d.jpg,glass,glass
+B+M flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+B+M flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+B+M flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+B+M flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+B+M flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+B+M flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+B+M flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+B+M flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+B+M flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+B+M flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+B+M flip-TTA,data/train/metal/21006aac6c.jpg,metal,metal
+B+M flip-TTA,data/train/metal/25ca7d174e.jpg,metal,metal
+B+M flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+B+M flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+B+M flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,plastic
+B+M flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+B+M flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+B+M flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+B+M flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+B+M flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+B+M flip-TTA,data/train/metal/77209e9514.jpg,metal,metal
+B+M flip-TTA,data/train/metal/78f2e06464.jpg,metal,metal
+B+M flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,glass
+B+M flip-TTA,data/train/metal/9fbddba715.jpg,metal,cardboard
+B+M flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+B+M flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+B+M flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,metal
+B+M flip-TTA,data/train/metal/e08f097415.jpg,metal,plastic
+B+M flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+B+M flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+B+M flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+B+M flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+B+M flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+B+M flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+B+M flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+B+M flip-TTA,data/train/paper/3f9aa76254.jpg,paper,cardboard
+B+M flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+B+M flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,cardboard
+B+M flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,paper
+B+M flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+B+M flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+B+M flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+B+M flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+B+M flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,paper
+B+M flip-TTA,data/train/paper/c0094a2a13.jpg,paper,metal
+B+M flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+B+M flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,paper
+B+M flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+B+M flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+B+M flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,glass
+B+M flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,glass
+B+M flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/635771119c.jpg,plastic,paper
+B+M flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+B+M flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,glass
+B+M flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,glass
+B+M flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+B+M flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+B+R,data/train/cardboard/03488287fc.jpg,cardboard,paper
+B+R,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+B+R,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+B+R,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+B+R,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+B+R,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+B+R,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+B+R,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+B+R,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+B+R,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+B+R,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+B+R,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+B+R,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+B+R,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+B+R,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+B+R,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+B+R,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+B+R,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+B+R,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+B+R,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+B+R,data/train/glass/0354a7d42a.jpg,glass,glass
+B+R,data/train/glass/083bab0297.jpg,glass,metal
+B+R,data/train/glass/09aa575076.jpg,glass,glass
+B+R,data/train/glass/25eae2cbc1.jpg,glass,glass
+B+R,data/train/glass/3610260610.jpg,glass,plastic
+B+R,data/train/glass/3811148afc.jpg,glass,glass
+B+R,data/train/glass/3a753fc2da.jpg,glass,plastic
+B+R,data/train/glass/415195bc1f.jpg,glass,glass
+B+R,data/train/glass/45d2e95c92.jpg,glass,glass
+B+R,data/train/glass/5f5eb430f8.jpg,glass,glass
+B+R,data/train/glass/66890e625d.jpg,glass,paper
+B+R,data/train/glass/6a822305d2.jpg,glass,metal
+B+R,data/train/glass/950a3772e7.jpg,glass,glass
+B+R,data/train/glass/9c0224cfdf.jpg,glass,glass
+B+R,data/train/glass/adbb2cd5ed.jpg,glass,glass
+B+R,data/train/glass/b8b2a95ebf.jpg,glass,glass
+B+R,data/train/glass/bb67911d5b.jpg,glass,glass
+B+R,data/train/glass/d18a751515.jpg,glass,glass
+B+R,data/train/glass/d87b36e45b.jpg,glass,glass
+B+R,data/train/glass/e15485a68c.jpg,glass,glass
+B+R,data/train/metal/1a81059357.jpg,metal,metal
+B+R,data/train/metal/21006aac6c.jpg,metal,metal
+B+R,data/train/metal/25ca7d174e.jpg,metal,metal
+B+R,data/train/metal/279ed657b1.jpg,metal,metal
+B+R,data/train/metal/3a96730994.jpg,metal,glass
+B+R,data/train/metal/5b24a5d22b.jpg,metal,metal
+B+R,data/train/metal/5b647008ef.jpg,metal,metal
+B+R,data/train/metal/6655de329b.jpg,metal,metal
+B+R,data/train/metal/66ff9dd68c.jpg,metal,metal
+B+R,data/train/metal/6801fe9501.jpg,metal,metal
+B+R,data/train/metal/768e82a576.jpg,metal,metal
+B+R,data/train/metal/77209e9514.jpg,metal,glass
+B+R,data/train/metal/78f2e06464.jpg,metal,metal
+B+R,data/train/metal/9dcd88c1b0.jpg,metal,metal
+B+R,data/train/metal/9fbddba715.jpg,metal,cardboard
+B+R,data/train/metal/ba6581aff8.jpg,metal,metal
+B+R,data/train/metal/bacdd4280a.jpg,metal,metal
+B+R,data/train/metal/c11cdb5aa8.jpg,metal,metal
+B+R,data/train/metal/e08f097415.jpg,metal,metal
+B+R,data/train/metal/eeb07859c0.jpg,metal,metal
+B+R,data/train/paper/01e76aaa64.jpg,paper,paper
+B+R,data/train/paper/02b5f553f6.jpg,paper,paper
+B+R,data/train/paper/1c6e82eeef.jpg,paper,paper
+B+R,data/train/paper/2466e9f0e4.jpg,paper,paper
+B+R,data/train/paper/25c5253bc5.jpg,paper,paper
+B+R,data/train/paper/332d4b77c6.jpg,paper,metal
+B+R,data/train/paper/3f9aa76254.jpg,paper,paper
+B+R,data/train/paper/4890198dbc.jpg,paper,paper
+B+R,data/train/paper/4b1b9f74b4.jpg,paper,cardboard
+B+R,data/train/paper/7ec5079bb0.jpg,paper,paper
+B+R,data/train/paper/826daa6fca.jpg,paper,paper
+B+R,data/train/paper/85858dc64f.jpg,paper,paper
+B+R,data/train/paper/9059547a65.jpg,paper,paper
+B+R,data/train/paper/90c57a74a2.jpg,paper,paper
+B+R,data/train/paper/ae5efa64ec.jpg,paper,paper
+B+R,data/train/paper/c0094a2a13.jpg,paper,paper
+B+R,data/train/paper/c90d33c83c.jpg,paper,paper
+B+R,data/train/paper/ef9f5a2a94.jpg,paper,paper
+B+R,data/train/paper/f0118bd88e.jpg,paper,paper
+B+R,data/train/paper/f50ac1fcc1.jpg,paper,paper
+B+R,data/train/plastic/184c6a0170.jpg,plastic,glass
+B+R,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+B+R,data/train/plastic/3f83abceda.jpg,plastic,plastic
+B+R,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+B+R,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+B+R,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+B+R,data/train/plastic/635771119c.jpg,plastic,paper
+B+R,data/train/plastic/680a8852b4.jpg,plastic,plastic
+B+R,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+B+R,data/train/plastic/9541b5611a.jpg,plastic,plastic
+B+R,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+B+R,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+B+R,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+B+R,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+B+R,data/train/plastic/d09a83576b.jpg,plastic,glass
+B+R,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+B+R,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+B+R,data/train/plastic/f79a040f67.jpg,plastic,plastic
+B+R,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+B+R,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+B+R flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+B+R flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+B+R flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+B+R flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+B+R flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+B+R flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+B+R flip-TTA,data/train/glass/083bab0297.jpg,glass,glass
+B+R flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+B+R flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+B+R flip-TTA,data/train/glass/3610260610.jpg,glass,plastic
+B+R flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+B+R flip-TTA,data/train/glass/3a753fc2da.jpg,glass,plastic
+B+R flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+B+R flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+B+R flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+B+R flip-TTA,data/train/glass/66890e625d.jpg,glass,paper
+B+R flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+B+R flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+B+R flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+B+R flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+B+R flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+B+R flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+B+R flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+B+R flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+B+R flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+B+R flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+B+R flip-TTA,data/train/metal/21006aac6c.jpg,metal,metal
+B+R flip-TTA,data/train/metal/25ca7d174e.jpg,metal,metal
+B+R flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+B+R flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+B+R flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,metal
+B+R flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+B+R flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+B+R flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+B+R flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+B+R flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+B+R flip-TTA,data/train/metal/77209e9514.jpg,metal,glass
+B+R flip-TTA,data/train/metal/78f2e06464.jpg,metal,metal
+B+R flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,metal
+B+R flip-TTA,data/train/metal/9fbddba715.jpg,metal,cardboard
+B+R flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+B+R flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+B+R flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,glass
+B+R flip-TTA,data/train/metal/e08f097415.jpg,metal,metal
+B+R flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+B+R flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+B+R flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+B+R flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+B+R flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+B+R flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+B+R flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+B+R flip-TTA,data/train/paper/3f9aa76254.jpg,paper,paper
+B+R flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+B+R flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,paper
+B+R flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,paper
+B+R flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+B+R flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+B+R flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+B+R flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+B+R flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,paper
+B+R flip-TTA,data/train/paper/c0094a2a13.jpg,paper,paper
+B+R flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+B+R flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,paper
+B+R flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+B+R flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+B+R flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,glass
+B+R flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/635771119c.jpg,plastic,paper
+B+R flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+B+R flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,glass
+B+R flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+B+R flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+M+R,data/train/cardboard/03488287fc.jpg,cardboard,paper
+M+R,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+M+R,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+M+R,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+M+R,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+M+R,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+M+R,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+M+R,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+M+R,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+M+R,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+M+R,data/train/cardboard/89e3d72992.jpg,cardboard,metal
+M+R,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+M+R,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+M+R,data/train/cardboard/b5ae2a94d1.jpg,cardboard,cardboard
+M+R,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+M+R,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+M+R,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+M+R,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+M+R,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+M+R,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+M+R,data/train/glass/0354a7d42a.jpg,glass,glass
+M+R,data/train/glass/083bab0297.jpg,glass,metal
+M+R,data/train/glass/09aa575076.jpg,glass,glass
+M+R,data/train/glass/25eae2cbc1.jpg,glass,glass
+M+R,data/train/glass/3610260610.jpg,glass,plastic
+M+R,data/train/glass/3811148afc.jpg,glass,glass
+M+R,data/train/glass/3a753fc2da.jpg,glass,plastic
+M+R,data/train/glass/415195bc1f.jpg,glass,glass
+M+R,data/train/glass/45d2e95c92.jpg,glass,glass
+M+R,data/train/glass/5f5eb430f8.jpg,glass,glass
+M+R,data/train/glass/66890e625d.jpg,glass,glass
+M+R,data/train/glass/6a822305d2.jpg,glass,metal
+M+R,data/train/glass/950a3772e7.jpg,glass,glass
+M+R,data/train/glass/9c0224cfdf.jpg,glass,glass
+M+R,data/train/glass/adbb2cd5ed.jpg,glass,glass
+M+R,data/train/glass/b8b2a95ebf.jpg,glass,glass
+M+R,data/train/glass/bb67911d5b.jpg,glass,glass
+M+R,data/train/glass/d18a751515.jpg,glass,glass
+M+R,data/train/glass/d87b36e45b.jpg,glass,glass
+M+R,data/train/glass/e15485a68c.jpg,glass,glass
+M+R,data/train/metal/1a81059357.jpg,metal,metal
+M+R,data/train/metal/21006aac6c.jpg,metal,metal
+M+R,data/train/metal/25ca7d174e.jpg,metal,metal
+M+R,data/train/metal/279ed657b1.jpg,metal,metal
+M+R,data/train/metal/3a96730994.jpg,metal,glass
+M+R,data/train/metal/5b24a5d22b.jpg,metal,plastic
+M+R,data/train/metal/5b647008ef.jpg,metal,metal
+M+R,data/train/metal/6655de329b.jpg,metal,metal
+M+R,data/train/metal/66ff9dd68c.jpg,metal,metal
+M+R,data/train/metal/6801fe9501.jpg,metal,metal
+M+R,data/train/metal/768e82a576.jpg,metal,metal
+M+R,data/train/metal/77209e9514.jpg,metal,metal
+M+R,data/train/metal/78f2e06464.jpg,metal,metal
+M+R,data/train/metal/9dcd88c1b0.jpg,metal,glass
+M+R,data/train/metal/9fbddba715.jpg,metal,plastic
+M+R,data/train/metal/ba6581aff8.jpg,metal,metal
+M+R,data/train/metal/bacdd4280a.jpg,metal,metal
+M+R,data/train/metal/c11cdb5aa8.jpg,metal,metal
+M+R,data/train/metal/e08f097415.jpg,metal,plastic
+M+R,data/train/metal/eeb07859c0.jpg,metal,metal
+M+R,data/train/paper/01e76aaa64.jpg,paper,paper
+M+R,data/train/paper/02b5f553f6.jpg,paper,paper
+M+R,data/train/paper/1c6e82eeef.jpg,paper,paper
+M+R,data/train/paper/2466e9f0e4.jpg,paper,paper
+M+R,data/train/paper/25c5253bc5.jpg,paper,paper
+M+R,data/train/paper/332d4b77c6.jpg,paper,metal
+M+R,data/train/paper/3f9aa76254.jpg,paper,cardboard
+M+R,data/train/paper/4890198dbc.jpg,paper,paper
+M+R,data/train/paper/4b1b9f74b4.jpg,paper,paper
+M+R,data/train/paper/7ec5079bb0.jpg,paper,paper
+M+R,data/train/paper/826daa6fca.jpg,paper,paper
+M+R,data/train/paper/85858dc64f.jpg,paper,paper
+M+R,data/train/paper/9059547a65.jpg,paper,paper
+M+R,data/train/paper/90c57a74a2.jpg,paper,paper
+M+R,data/train/paper/ae5efa64ec.jpg,paper,paper
+M+R,data/train/paper/c0094a2a13.jpg,paper,metal
+M+R,data/train/paper/c90d33c83c.jpg,paper,paper
+M+R,data/train/paper/ef9f5a2a94.jpg,paper,paper
+M+R,data/train/paper/f0118bd88e.jpg,paper,paper
+M+R,data/train/paper/f50ac1fcc1.jpg,paper,paper
+M+R,data/train/plastic/184c6a0170.jpg,plastic,glass
+M+R,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+M+R,data/train/plastic/3f83abceda.jpg,plastic,glass
+M+R,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+M+R,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+M+R,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+M+R,data/train/plastic/635771119c.jpg,plastic,paper
+M+R,data/train/plastic/680a8852b4.jpg,plastic,plastic
+M+R,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+M+R,data/train/plastic/9541b5611a.jpg,plastic,plastic
+M+R,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+M+R,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+M+R,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+M+R,data/train/plastic/c8f7b8a5df.jpg,plastic,glass
+M+R,data/train/plastic/d09a83576b.jpg,plastic,glass
+M+R,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+M+R,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+M+R,data/train/plastic/f79a040f67.jpg,plastic,plastic
+M+R,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+M+R,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+M+R flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+M+R flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+M+R flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+M+R flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,metal
+M+R flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+M+R flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+M+R flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+M+R flip-TTA,data/train/glass/083bab0297.jpg,glass,metal
+M+R flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+M+R flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+M+R flip-TTA,data/train/glass/3610260610.jpg,glass,glass
+M+R flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+M+R flip-TTA,data/train/glass/3a753fc2da.jpg,glass,plastic
+M+R flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+M+R flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+M+R flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+M+R flip-TTA,data/train/glass/66890e625d.jpg,glass,paper
+M+R flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+M+R flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+M+R flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+M+R flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+M+R flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+M+R flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+M+R flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+M+R flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+M+R flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+M+R flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+M+R flip-TTA,data/train/metal/21006aac6c.jpg,metal,metal
+M+R flip-TTA,data/train/metal/25ca7d174e.jpg,metal,metal
+M+R flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+M+R flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+M+R flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,plastic
+M+R flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+M+R flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+M+R flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+M+R flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+M+R flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+M+R flip-TTA,data/train/metal/77209e9514.jpg,metal,metal
+M+R flip-TTA,data/train/metal/78f2e06464.jpg,metal,metal
+M+R flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,glass
+M+R flip-TTA,data/train/metal/9fbddba715.jpg,metal,plastic
+M+R flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+M+R flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+M+R flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,metal
+M+R flip-TTA,data/train/metal/e08f097415.jpg,metal,plastic
+M+R flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+M+R flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+M+R flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+M+R flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+M+R flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+M+R flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+M+R flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+M+R flip-TTA,data/train/paper/3f9aa76254.jpg,paper,cardboard
+M+R flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+M+R flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,paper
+M+R flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,paper
+M+R flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+M+R flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+M+R flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+M+R flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+M+R flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,paper
+M+R flip-TTA,data/train/paper/c0094a2a13.jpg,paper,metal
+M+R flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+M+R flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,paper
+M+R flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+M+R flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+M+R flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,glass
+M+R flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,glass
+M+R flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/635771119c.jpg,plastic,paper
+M+R flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+M+R flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,glass
+M+R flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,glass
+M+R flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+M+R flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+E+B+M+R,data/train/cardboard/03488287fc.jpg,cardboard,paper
+E+B+M+R,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+E+B+M+R,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+E+B+M+R,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/b5ae2a94d1.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+E+B+M+R,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+E+B+M+R,data/train/glass/0354a7d42a.jpg,glass,glass
+E+B+M+R,data/train/glass/083bab0297.jpg,glass,glass
+E+B+M+R,data/train/glass/09aa575076.jpg,glass,glass
+E+B+M+R,data/train/glass/25eae2cbc1.jpg,glass,glass
+E+B+M+R,data/train/glass/3610260610.jpg,glass,plastic
+E+B+M+R,data/train/glass/3811148afc.jpg,glass,glass
+E+B+M+R,data/train/glass/3a753fc2da.jpg,glass,plastic
+E+B+M+R,data/train/glass/415195bc1f.jpg,glass,glass
+E+B+M+R,data/train/glass/45d2e95c92.jpg,glass,glass
+E+B+M+R,data/train/glass/5f5eb430f8.jpg,glass,glass
+E+B+M+R,data/train/glass/66890e625d.jpg,glass,glass
+E+B+M+R,data/train/glass/6a822305d2.jpg,glass,metal
+E+B+M+R,data/train/glass/950a3772e7.jpg,glass,glass
+E+B+M+R,data/train/glass/9c0224cfdf.jpg,glass,glass
+E+B+M+R,data/train/glass/adbb2cd5ed.jpg,glass,glass
+E+B+M+R,data/train/glass/b8b2a95ebf.jpg,glass,glass
+E+B+M+R,data/train/glass/bb67911d5b.jpg,glass,glass
+E+B+M+R,data/train/glass/d18a751515.jpg,glass,glass
+E+B+M+R,data/train/glass/d87b36e45b.jpg,glass,glass
+E+B+M+R,data/train/glass/e15485a68c.jpg,glass,glass
+E+B+M+R,data/train/metal/1a81059357.jpg,metal,metal
+E+B+M+R,data/train/metal/21006aac6c.jpg,metal,metal
+E+B+M+R,data/train/metal/25ca7d174e.jpg,metal,metal
+E+B+M+R,data/train/metal/279ed657b1.jpg,metal,metal
+E+B+M+R,data/train/metal/3a96730994.jpg,metal,glass
+E+B+M+R,data/train/metal/5b24a5d22b.jpg,metal,metal
+E+B+M+R,data/train/metal/5b647008ef.jpg,metal,metal
+E+B+M+R,data/train/metal/6655de329b.jpg,metal,metal
+E+B+M+R,data/train/metal/66ff9dd68c.jpg,metal,metal
+E+B+M+R,data/train/metal/6801fe9501.jpg,metal,metal
+E+B+M+R,data/train/metal/768e82a576.jpg,metal,metal
+E+B+M+R,data/train/metal/77209e9514.jpg,metal,glass
+E+B+M+R,data/train/metal/78f2e06464.jpg,metal,metal
+E+B+M+R,data/train/metal/9dcd88c1b0.jpg,metal,metal
+E+B+M+R,data/train/metal/9fbddba715.jpg,metal,cardboard
+E+B+M+R,data/train/metal/ba6581aff8.jpg,metal,metal
+E+B+M+R,data/train/metal/bacdd4280a.jpg,metal,metal
+E+B+M+R,data/train/metal/c11cdb5aa8.jpg,metal,metal
+E+B+M+R,data/train/metal/e08f097415.jpg,metal,metal
+E+B+M+R,data/train/metal/eeb07859c0.jpg,metal,metal
+E+B+M+R,data/train/paper/01e76aaa64.jpg,paper,paper
+E+B+M+R,data/train/paper/02b5f553f6.jpg,paper,paper
+E+B+M+R,data/train/paper/1c6e82eeef.jpg,paper,paper
+E+B+M+R,data/train/paper/2466e9f0e4.jpg,paper,paper
+E+B+M+R,data/train/paper/25c5253bc5.jpg,paper,paper
+E+B+M+R,data/train/paper/332d4b77c6.jpg,paper,metal
+E+B+M+R,data/train/paper/3f9aa76254.jpg,paper,cardboard
+E+B+M+R,data/train/paper/4890198dbc.jpg,paper,paper
+E+B+M+R,data/train/paper/4b1b9f74b4.jpg,paper,paper
+E+B+M+R,data/train/paper/7ec5079bb0.jpg,paper,paper
+E+B+M+R,data/train/paper/826daa6fca.jpg,paper,paper
+E+B+M+R,data/train/paper/85858dc64f.jpg,paper,paper
+E+B+M+R,data/train/paper/9059547a65.jpg,paper,paper
+E+B+M+R,data/train/paper/90c57a74a2.jpg,paper,paper
+E+B+M+R,data/train/paper/ae5efa64ec.jpg,paper,paper
+E+B+M+R,data/train/paper/c0094a2a13.jpg,paper,paper
+E+B+M+R,data/train/paper/c90d33c83c.jpg,paper,paper
+E+B+M+R,data/train/paper/ef9f5a2a94.jpg,paper,paper
+E+B+M+R,data/train/paper/f0118bd88e.jpg,paper,paper
+E+B+M+R,data/train/paper/f50ac1fcc1.jpg,paper,paper
+E+B+M+R,data/train/plastic/184c6a0170.jpg,plastic,glass
+E+B+M+R,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/3f83abceda.jpg,plastic,glass
+E+B+M+R,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/635771119c.jpg,plastic,paper
+E+B+M+R,data/train/plastic/680a8852b4.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/9541b5611a.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+E+B+M+R,data/train/plastic/c8f7b8a5df.jpg,plastic,glass
+E+B+M+R,data/train/plastic/d09a83576b.jpg,plastic,glass
+E+B+M+R,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/f79a040f67.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+E+B+M+R,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+E+B+M+R flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+E+B+M+R flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+E+B+M+R flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+E+B+M+R flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+E+B+M+R flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/083bab0297.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/3610260610.jpg,glass,plastic
+E+B+M+R flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/3a753fc2da.jpg,glass,plastic
+E+B+M+R flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/66890e625d.jpg,glass,metal
+E+B+M+R flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+E+B+M+R flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+E+B+M+R flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/21006aac6c.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/25ca7d174e.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+E+B+M+R flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/77209e9514.jpg,metal,glass
+E+B+M+R flip-TTA,data/train/metal/78f2e06464.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/9fbddba715.jpg,metal,cardboard
+E+B+M+R flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/e08f097415.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+E+B+M+R flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+E+B+M+R flip-TTA,data/train/paper/3f9aa76254.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/c0094a2a13.jpg,paper,metal
+E+B+M+R flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+E+B+M+R flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,glass
+E+B+M+R flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,glass
+E+B+M+R flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/635771119c.jpg,plastic,paper
+E+B+M+R flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+E+B+M+R flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,glass
+E+B+M+R flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,glass
+E+B+M+R flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+E+B+M+R flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+2E+R,data/train/cardboard/03488287fc.jpg,cardboard,paper
+2E+R,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+2E+R,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/64b82b7ed6.jpg,cardboard,metal
+2E+R,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+2E+R,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+2E+R,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+2E+R,data/train/glass/0354a7d42a.jpg,glass,glass
+2E+R,data/train/glass/083bab0297.jpg,glass,glass
+2E+R,data/train/glass/09aa575076.jpg,glass,glass
+2E+R,data/train/glass/25eae2cbc1.jpg,glass,glass
+2E+R,data/train/glass/3610260610.jpg,glass,plastic
+2E+R,data/train/glass/3811148afc.jpg,glass,glass
+2E+R,data/train/glass/3a753fc2da.jpg,glass,plastic
+2E+R,data/train/glass/415195bc1f.jpg,glass,glass
+2E+R,data/train/glass/45d2e95c92.jpg,glass,glass
+2E+R,data/train/glass/5f5eb430f8.jpg,glass,glass
+2E+R,data/train/glass/66890e625d.jpg,glass,metal
+2E+R,data/train/glass/6a822305d2.jpg,glass,metal
+2E+R,data/train/glass/950a3772e7.jpg,glass,glass
+2E+R,data/train/glass/9c0224cfdf.jpg,glass,glass
+2E+R,data/train/glass/adbb2cd5ed.jpg,glass,glass
+2E+R,data/train/glass/b8b2a95ebf.jpg,glass,glass
+2E+R,data/train/glass/bb67911d5b.jpg,glass,glass
+2E+R,data/train/glass/d18a751515.jpg,glass,glass
+2E+R,data/train/glass/d87b36e45b.jpg,glass,glass
+2E+R,data/train/glass/e15485a68c.jpg,glass,glass
+2E+R,data/train/metal/1a81059357.jpg,metal,metal
+2E+R,data/train/metal/21006aac6c.jpg,metal,metal
+2E+R,data/train/metal/25ca7d174e.jpg,metal,plastic
+2E+R,data/train/metal/279ed657b1.jpg,metal,metal
+2E+R,data/train/metal/3a96730994.jpg,metal,glass
+2E+R,data/train/metal/5b24a5d22b.jpg,metal,metal
+2E+R,data/train/metal/5b647008ef.jpg,metal,metal
+2E+R,data/train/metal/6655de329b.jpg,metal,metal
+2E+R,data/train/metal/66ff9dd68c.jpg,metal,metal
+2E+R,data/train/metal/6801fe9501.jpg,metal,metal
+2E+R,data/train/metal/768e82a576.jpg,metal,metal
+2E+R,data/train/metal/77209e9514.jpg,metal,glass
+2E+R,data/train/metal/78f2e06464.jpg,metal,metal
+2E+R,data/train/metal/9dcd88c1b0.jpg,metal,metal
+2E+R,data/train/metal/9fbddba715.jpg,metal,cardboard
+2E+R,data/train/metal/ba6581aff8.jpg,metal,metal
+2E+R,data/train/metal/bacdd4280a.jpg,metal,metal
+2E+R,data/train/metal/c11cdb5aa8.jpg,metal,glass
+2E+R,data/train/metal/e08f097415.jpg,metal,metal
+2E+R,data/train/metal/eeb07859c0.jpg,metal,metal
+2E+R,data/train/paper/01e76aaa64.jpg,paper,paper
+2E+R,data/train/paper/02b5f553f6.jpg,paper,paper
+2E+R,data/train/paper/1c6e82eeef.jpg,paper,paper
+2E+R,data/train/paper/2466e9f0e4.jpg,paper,paper
+2E+R,data/train/paper/25c5253bc5.jpg,paper,paper
+2E+R,data/train/paper/332d4b77c6.jpg,paper,metal
+2E+R,data/train/paper/3f9aa76254.jpg,paper,paper
+2E+R,data/train/paper/4890198dbc.jpg,paper,paper
+2E+R,data/train/paper/4b1b9f74b4.jpg,paper,paper
+2E+R,data/train/paper/7ec5079bb0.jpg,paper,paper
+2E+R,data/train/paper/826daa6fca.jpg,paper,paper
+2E+R,data/train/paper/85858dc64f.jpg,paper,paper
+2E+R,data/train/paper/9059547a65.jpg,paper,paper
+2E+R,data/train/paper/90c57a74a2.jpg,paper,paper
+2E+R,data/train/paper/ae5efa64ec.jpg,paper,paper
+2E+R,data/train/paper/c0094a2a13.jpg,paper,paper
+2E+R,data/train/paper/c90d33c83c.jpg,paper,paper
+2E+R,data/train/paper/ef9f5a2a94.jpg,paper,paper
+2E+R,data/train/paper/f0118bd88e.jpg,paper,paper
+2E+R,data/train/paper/f50ac1fcc1.jpg,paper,paper
+2E+R,data/train/plastic/184c6a0170.jpg,plastic,plastic
+2E+R,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+2E+R,data/train/plastic/3f83abceda.jpg,plastic,glass
+2E+R,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+2E+R,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+2E+R,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+2E+R,data/train/plastic/635771119c.jpg,plastic,paper
+2E+R,data/train/plastic/680a8852b4.jpg,plastic,plastic
+2E+R,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+2E+R,data/train/plastic/9541b5611a.jpg,plastic,plastic
+2E+R,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+2E+R,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+2E+R,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+2E+R,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+2E+R,data/train/plastic/d09a83576b.jpg,plastic,glass
+2E+R,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+2E+R,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+2E+R,data/train/plastic/f79a040f67.jpg,plastic,plastic
+2E+R,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+2E+R,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+2E+R flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+2E+R flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+2E+R flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+2E+R flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,paper
+2E+R flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+2E+R flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/083bab0297.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/3610260610.jpg,glass,plastic
+2E+R flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/3a753fc2da.jpg,glass,plastic
+2E+R flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/66890e625d.jpg,glass,metal
+2E+R flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+2E+R flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+2E+R flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+2E+R flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/21006aac6c.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/25ca7d174e.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+2E+R flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/77209e9514.jpg,metal,glass
+2E+R flip-TTA,data/train/metal/78f2e06464.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/9fbddba715.jpg,metal,cardboard
+2E+R flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,glass
+2E+R flip-TTA,data/train/metal/e08f097415.jpg,metal,metal
+2E+R flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+2E+R flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+2E+R flip-TTA,data/train/paper/3f9aa76254.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/c0094a2a13.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+2E+R flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+2E+R flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,glass
+2E+R flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,glass
+2E+R flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/635771119c.jpg,plastic,paper
+2E+R flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+2E+R flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,glass
+2E+R flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+2E+R flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+3E+B+M+R,data/train/cardboard/03488287fc.jpg,cardboard,paper
+3E+B+M+R,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+3E+B+M+R,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+3E+B+M+R,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/b5ae2a94d1.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+3E+B+M+R,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+3E+B+M+R,data/train/glass/0354a7d42a.jpg,glass,glass
+3E+B+M+R,data/train/glass/083bab0297.jpg,glass,glass
+3E+B+M+R,data/train/glass/09aa575076.jpg,glass,glass
+3E+B+M+R,data/train/glass/25eae2cbc1.jpg,glass,glass
+3E+B+M+R,data/train/glass/3610260610.jpg,glass,plastic
+3E+B+M+R,data/train/glass/3811148afc.jpg,glass,glass
+3E+B+M+R,data/train/glass/3a753fc2da.jpg,glass,plastic
+3E+B+M+R,data/train/glass/415195bc1f.jpg,glass,glass
+3E+B+M+R,data/train/glass/45d2e95c92.jpg,glass,glass
+3E+B+M+R,data/train/glass/5f5eb430f8.jpg,glass,glass
+3E+B+M+R,data/train/glass/66890e625d.jpg,glass,metal
+3E+B+M+R,data/train/glass/6a822305d2.jpg,glass,metal
+3E+B+M+R,data/train/glass/950a3772e7.jpg,glass,glass
+3E+B+M+R,data/train/glass/9c0224cfdf.jpg,glass,glass
+3E+B+M+R,data/train/glass/adbb2cd5ed.jpg,glass,glass
+3E+B+M+R,data/train/glass/b8b2a95ebf.jpg,glass,glass
+3E+B+M+R,data/train/glass/bb67911d5b.jpg,glass,glass
+3E+B+M+R,data/train/glass/d18a751515.jpg,glass,glass
+3E+B+M+R,data/train/glass/d87b36e45b.jpg,glass,glass
+3E+B+M+R,data/train/glass/e15485a68c.jpg,glass,glass
+3E+B+M+R,data/train/metal/1a81059357.jpg,metal,metal
+3E+B+M+R,data/train/metal/21006aac6c.jpg,metal,metal
+3E+B+M+R,data/train/metal/25ca7d174e.jpg,metal,metal
+3E+B+M+R,data/train/metal/279ed657b1.jpg,metal,metal
+3E+B+M+R,data/train/metal/3a96730994.jpg,metal,glass
+3E+B+M+R,data/train/metal/5b24a5d22b.jpg,metal,metal
+3E+B+M+R,data/train/metal/5b647008ef.jpg,metal,metal
+3E+B+M+R,data/train/metal/6655de329b.jpg,metal,metal
+3E+B+M+R,data/train/metal/66ff9dd68c.jpg,metal,metal
+3E+B+M+R,data/train/metal/6801fe9501.jpg,metal,metal
+3E+B+M+R,data/train/metal/768e82a576.jpg,metal,metal
+3E+B+M+R,data/train/metal/77209e9514.jpg,metal,glass
+3E+B+M+R,data/train/metal/78f2e06464.jpg,metal,metal
+3E+B+M+R,data/train/metal/9dcd88c1b0.jpg,metal,metal
+3E+B+M+R,data/train/metal/9fbddba715.jpg,metal,cardboard
+3E+B+M+R,data/train/metal/ba6581aff8.jpg,metal,metal
+3E+B+M+R,data/train/metal/bacdd4280a.jpg,metal,metal
+3E+B+M+R,data/train/metal/c11cdb5aa8.jpg,metal,glass
+3E+B+M+R,data/train/metal/e08f097415.jpg,metal,metal
+3E+B+M+R,data/train/metal/eeb07859c0.jpg,metal,metal
+3E+B+M+R,data/train/paper/01e76aaa64.jpg,paper,paper
+3E+B+M+R,data/train/paper/02b5f553f6.jpg,paper,paper
+3E+B+M+R,data/train/paper/1c6e82eeef.jpg,paper,paper
+3E+B+M+R,data/train/paper/2466e9f0e4.jpg,paper,paper
+3E+B+M+R,data/train/paper/25c5253bc5.jpg,paper,paper
+3E+B+M+R,data/train/paper/332d4b77c6.jpg,paper,metal
+3E+B+M+R,data/train/paper/3f9aa76254.jpg,paper,paper
+3E+B+M+R,data/train/paper/4890198dbc.jpg,paper,paper
+3E+B+M+R,data/train/paper/4b1b9f74b4.jpg,paper,cardboard
+3E+B+M+R,data/train/paper/7ec5079bb0.jpg,paper,paper
+3E+B+M+R,data/train/paper/826daa6fca.jpg,paper,paper
+3E+B+M+R,data/train/paper/85858dc64f.jpg,paper,paper
+3E+B+M+R,data/train/paper/9059547a65.jpg,paper,paper
+3E+B+M+R,data/train/paper/90c57a74a2.jpg,paper,paper
+3E+B+M+R,data/train/paper/ae5efa64ec.jpg,paper,paper
+3E+B+M+R,data/train/paper/c0094a2a13.jpg,paper,paper
+3E+B+M+R,data/train/paper/c90d33c83c.jpg,paper,paper
+3E+B+M+R,data/train/paper/ef9f5a2a94.jpg,paper,paper
+3E+B+M+R,data/train/paper/f0118bd88e.jpg,paper,paper
+3E+B+M+R,data/train/paper/f50ac1fcc1.jpg,paper,paper
+3E+B+M+R,data/train/plastic/184c6a0170.jpg,plastic,glass
+3E+B+M+R,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/3f83abceda.jpg,plastic,glass
+3E+B+M+R,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/635771119c.jpg,plastic,paper
+3E+B+M+R,data/train/plastic/680a8852b4.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/9541b5611a.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/a6f4e551ad.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/c8f7b8a5df.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/d09a83576b.jpg,plastic,glass
+3E+B+M+R,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/f79a040f67.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+3E+B+M+R,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/cardboard/03488287fc.jpg,cardboard,paper
+3E+B+M+R flip-TTA,data/train/cardboard/224714ac9e.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/23e627f158.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/35c9b14402.jpg,cardboard,paper
+3E+B+M+R flip-TTA,data/train/cardboard/5e300f6388.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/64b82b7ed6.jpg,cardboard,plastic
+3E+B+M+R flip-TTA,data/train/cardboard/67681c63e1.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/71fc964c92.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/74320f6d84.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/74866b8cc7.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/89e3d72992.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/8d39061b99.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/ad7570f611.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/b5ae2a94d1.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/bb6623b6f2.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/bc5e4d535c.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/ca9a223dc6.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/d4ce410132.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/edc96f0bd6.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/cardboard/ee2be9a4f3.jpg,cardboard,cardboard
+3E+B+M+R flip-TTA,data/train/glass/0354a7d42a.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/083bab0297.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/09aa575076.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/25eae2cbc1.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/3610260610.jpg,glass,plastic
+3E+B+M+R flip-TTA,data/train/glass/3811148afc.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/3a753fc2da.jpg,glass,plastic
+3E+B+M+R flip-TTA,data/train/glass/415195bc1f.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/45d2e95c92.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/5f5eb430f8.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/66890e625d.jpg,glass,metal
+3E+B+M+R flip-TTA,data/train/glass/6a822305d2.jpg,glass,metal
+3E+B+M+R flip-TTA,data/train/glass/950a3772e7.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/9c0224cfdf.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/adbb2cd5ed.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/b8b2a95ebf.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/bb67911d5b.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/d18a751515.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/d87b36e45b.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/glass/e15485a68c.jpg,glass,glass
+3E+B+M+R flip-TTA,data/train/metal/1a81059357.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/21006aac6c.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/25ca7d174e.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/279ed657b1.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/3a96730994.jpg,metal,glass
+3E+B+M+R flip-TTA,data/train/metal/5b24a5d22b.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/5b647008ef.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/6655de329b.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/66ff9dd68c.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/6801fe9501.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/768e82a576.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/77209e9514.jpg,metal,glass
+3E+B+M+R flip-TTA,data/train/metal/78f2e06464.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/9dcd88c1b0.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/9fbddba715.jpg,metal,cardboard
+3E+B+M+R flip-TTA,data/train/metal/ba6581aff8.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/bacdd4280a.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/c11cdb5aa8.jpg,metal,glass
+3E+B+M+R flip-TTA,data/train/metal/e08f097415.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/metal/eeb07859c0.jpg,metal,metal
+3E+B+M+R flip-TTA,data/train/paper/01e76aaa64.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/02b5f553f6.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/1c6e82eeef.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/2466e9f0e4.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/25c5253bc5.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/332d4b77c6.jpg,paper,metal
+3E+B+M+R flip-TTA,data/train/paper/3f9aa76254.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/4890198dbc.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/4b1b9f74b4.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/7ec5079bb0.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/826daa6fca.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/85858dc64f.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/9059547a65.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/90c57a74a2.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/ae5efa64ec.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/c0094a2a13.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/c90d33c83c.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/ef9f5a2a94.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/f0118bd88e.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/paper/f50ac1fcc1.jpg,paper,paper
+3E+B+M+R flip-TTA,data/train/plastic/184c6a0170.jpg,plastic,glass
+3E+B+M+R flip-TTA,data/train/plastic/1e3afd00ab.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/3f83abceda.jpg,plastic,glass
+3E+B+M+R flip-TTA,data/train/plastic/5f24133dc0.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/5f4c2e7fea.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/618cb2a9c4.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/635771119c.jpg,plastic,paper
+3E+B+M+R flip-TTA,data/train/plastic/680a8852b4.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/8dfb00e354.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/9541b5611a.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/9f3efcf252.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/a0e5ab3ec8.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/a6f4e551ad.jpg,plastic,glass
+3E+B+M+R flip-TTA,data/train/plastic/c8f7b8a5df.jpg,plastic,glass
+3E+B+M+R flip-TTA,data/train/plastic/d09a83576b.jpg,plastic,glass
+3E+B+M+R flip-TTA,data/train/plastic/d426b47e6f.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/dc405d40ce.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/f79a040f67.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/fd4dadd745.jpg,plastic,plastic
+3E+B+M+R flip-TTA,data/train/plastic/fe32a1c2b6.jpg,plastic,plastic
