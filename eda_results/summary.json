@@ -1,0 +1,107 @@
+{
+  "files": {
+    "cardboard": 100,
+    "glass": 100,
+    "metal": 100,
+    "paper": 100,
+    "plastic": 100
+  },
+  "readable": 500,
+  "unreadable": 0,
+  "dimensions": {
+    "256x256": 500
+  },
+  "modes": {
+    "RGB": 500
+  },
+  "duplicate_pairs": {},
+  "seed": 42,
+  "near_threshold": 5,
+  "classes": {
+    "cardboard": {
+      "split": {
+        "train": 80,
+        "validation": 20
+      },
+      "means": {
+        "R": 152.39,
+        "G": 144.51,
+        "B": 138.78,
+        "brightness": 146.21,
+        "contrast": 44.47
+      },
+      "brightness_p10_p90": [
+        118.1,
+        176.8
+      ]
+    },
+    "glass": {
+      "split": {
+        "train": 80,
+        "validation": 20
+      },
+      "means": {
+        "R": 155.06,
+        "G": 154.36,
+        "B": 153.63,
+        "brightness": 154.49,
+        "contrast": 40.98
+      },
+      "brightness_p10_p90": [
+        124.7,
+        184.0
+      ]
+    },
+    "metal": {
+      "split": {
+        "train": 80,
+        "validation": 20
+      },
+      "means": {
+        "R": 153.99,
+        "G": 148.9,
+        "B": 142.03,
+        "brightness": 149.64,
+        "contrast": 50.74
+      },
+      "brightness_p10_p90": [
+        107.7,
+        188.7
+      ]
+    },
+    "paper": {
+      "split": {
+        "train": 80,
+        "validation": 20
+      },
+      "means": {
+        "R": 154.26,
+        "G": 150.1,
+        "B": 143.54,
+        "brightness": 150.6,
+        "contrast": 46.01
+      },
+      "brightness_p10_p90": [
+        119.2,
+        183.9
+      ]
+    },
+    "plastic": {
+      "split": {
+        "train": 80,
+        "validation": 20
+      },
+      "means": {
+        "R": 145.14,
+        "G": 150.14,
+        "B": 151.08,
+        "brightness": 148.75,
+        "contrast": 38.62
+      },
+      "brightness_p10_p90": [
+        121.3,
+        172.6
+      ]
+    }
+  }
+}
