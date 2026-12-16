@@ -1,96 +1,181 @@
-"""Train the model and keep its best version in model.pt.    Run: python train.py"""
+"""Train the Sprint 2 baseline from the Sprint 1 manifest. Run: python train.py"""
+import csv
+import json
+import os
+import platform
 import random
 import time
+from pathlib import Path
 
 import torch
+from PIL import Image, ImageDraw
 from torch import nn
 from torch.utils.data import DataLoader, Subset
-from torchvision import transforms as T
 from torchvision.datasets import ImageFolder
 
-from model import CLASSES, build_model, eval_transform, save_model
+from model import CLASSES, build_model, eval_transform, load_model, predict, save_model
 
-# Your settings: change them, and write down what each change gives.
-MODEL = "mobilenet_v3_small"        # mobilenet_v3_small | resnet18 | efficientnet_b0
-EPOCHS = 5
-BATCH_SIZE = 32
-LEARNING_RATE = 1e-3
+MODEL = "mobilenet_v3_small"
+EPOCHS, BATCH_SIZE, SEED = 15, 32, 42
+LEARNING_RATE = 0.001
 DEVICE = "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu"
-
-# TO_DO 5: data augmentation. With 100 images per class, this matters.
-#   For now, training images are not changed at all. Build your own T.Compose([...]) with random changes,
-#   and end it with the same ToTensor and Normalize as eval_transform (see model.py).
+OUT = Path("baseline_results")
 train_transform = eval_transform
 
 
-def make_loaders(val_share=0.2, seed=2):
-    """Keep 20% of each class for validation: images the model never trains on.
-    That is only 100 images: a difference of 2 or 3 points between two trainings may be luck."""
-    train_set = ImageFolder("data/train", transform=train_transform)
-    val_set = ImageFolder("data/train", transform=eval_transform)
-    assert train_set.classes == CLASSES, "data/train must contain exactly the 5 class folders"
-    rng, train_ids, val_ids = random.Random(seed), [], []
-    for c in range(len(CLASSES)):
-        ids = [i for i, y in enumerate(train_set.targets) if y == c]
-        rng.shuffle(ids)
-        n = int(len(ids) * val_share)
-        val_ids += ids[:n]
-        train_ids += ids[n:]
-    return (DataLoader(Subset(train_set, train_ids), BATCH_SIZE, shuffle=True),
-            DataLoader(Subset(val_set, val_ids), BATCH_SIZE))
+def make_loaders(val_share=0.2, seed=SEED):
+    """The manifest fixes membership. The seed controls training order only."""
+    dataset = ImageFolder("data/train", transform=eval_transform)
+    if dataset.classes != CLASSES or val_share != 0.2:
+        raise ValueError("Expected the official classes and fixed 80/20 manifest")
+    index = {Path(path).as_posix(): i for i, (path, _) in enumerate(dataset.samples)}
+    ids = {"train": [], "validation": []}
+    groups = {}
+    with open("eda_results/split.csv", newline="", encoding="utf-8") as stream:
+        for row in csv.DictReader(stream):
+            path, split, group = row["path"], row["split"], row["group"]
+            i = index.pop(path)  # rejects unknown paths and repeated entries
+            if CLASSES[dataset.targets[i]] != row["label"] or groups.setdefault(group, split) != split:
+                raise ValueError(f"Label mismatch or duplicate-group leakage at {path}")
+            ids[split].append(i)
+    if index:
+        raise ValueError("Manifest omits training images")
+    for split, count in (("train", 80), ("validation", 20)):
+        labels = [dataset.targets[i] for i in ids[split]]
+        if any(labels.count(c) != count for c in range(len(CLASSES))):
+            raise ValueError(f"Unexpected class counts in {split}")
+    return (DataLoader(Subset(dataset, ids["train"]), BATCH_SIZE, shuffle=True,
+                       generator=torch.Generator().manual_seed(seed)),
+            DataLoader(Subset(dataset, ids["validation"]), BATCH_SIZE))
+
+
+def run_epoch(model, loader, loss_fn, optimizer=None):
+    training = optimizer is not None
+    model.train(training)
+    if training:
+        # Keep batch-normalization buffers in frozen backbone blocks fixed.
+        for block in model.children():
+            if not any(p.requires_grad for p in block.parameters()):
+                block.eval()
+    total = 0.0
+    matrix = torch.zeros((5, 5), dtype=torch.long)
+    with torch.set_grad_enabled(training):
+        for images, labels in loader:
+            images, labels = images.to(DEVICE), labels.to(DEVICE)
+            if training:
+                optimizer.zero_grad(set_to_none=True)
+            logits = model(images)
+            loss = loss_fn(logits, labels)
+            if training:
+                loss.backward()
+                optimizer.step()
+            total += loss.item() * len(labels)
+            pairs = (labels * 5 + logits.detach().argmax(1)).cpu()
+            matrix += torch.bincount(pairs, minlength=25).reshape(5, 5)
+    return total / len(loader.dataset), matrix.diag().sum().item() / len(loader.dataset), matrix
 
 
 def train_one_epoch(model, loader, optimizer, loss_fn):
-    """One pass over the training images. Return the average loss."""
-    model.train()
-    total = 0.0
-    for images, labels in loader:
-        images, labels = images.to(DEVICE), labels.to(DEVICE)
-
-        # TO_DO 3: one training step.
-        #   Reset the gradients, compute the outputs and the loss, backpropagate, update the weights.
-        loss = None
-        if loss is None:
-            raise NotImplementedError("TO_DO 3 in train.py: write the training step")
-
-        total += loss.item() * len(images)
-    return total / len(loader.dataset)
+    return run_epoch(model, loader, loss_fn, optimizer)[0]
 
 
-@torch.no_grad()
 def evaluate(model, loader):
-    """Return the accuracy on the loader, between 0 and 1."""
-    model.eval()
-    correct = 0
-    for images, labels in loader:
-        images, labels = images.to(DEVICE), labels.to(DEVICE)
+    return run_epoch(model, loader, nn.CrossEntropyLoss())[1]
 
-        # TO_DO 4: add to `correct` the number of images whose highest output is the right class.
-        raise NotImplementedError("TO_DO 4 in train.py: count the correct predictions")
 
-    return correct / len(loader.dataset)
+def write_csv(name, rows):
+    with (OUT / name).open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def plots(history, matrix):
+    """Draw directly with Pillow, already required by the challenge."""
+    ink, teal, orange = "#243447", "#007c83", "#ac5020"
+    image = Image.new("RGB", (860, 340), "white")
+    draw = ImageDraw.Draw(image)
+    draw.text((28, 12), "MobileNetV3 Small  /  Learning curves", fill=ink, font_size=22)
+    draw.text((600, 18), "Training", fill=teal, font_size=16)
+    draw.text((691, 18), "Validation", fill=orange, font_size=16)
+    for n, metric in enumerate(("loss", "accuracy")):
+        left = 55 + 420 * n
+        high = 1 if n else max(row[s + metric] for row in history for s in ("train_", "val_")) * 1.05
+        draw.text((left, 62), ("Cross-entropy loss", "Accuracy")[n], fill=ink, font_size=16)
+        for tick in range(5):
+            y = 270 - tick * 43
+            draw.line((left, y, left + 320, y), fill="#d8dfe4")
+            draw.text((left-39, y-7), f"{high*tick/4:.2f}", fill=ink)
+        for prefix, color in (("train_", teal), ("val_", orange)):
+            points = [(left + i*320/(len(history)-1), 270 - 172*r[prefix+metric]/high)
+                      for i, r in enumerate(history)]
+            draw.line(points, fill=color, width=3)
+        for epoch in (1, 5, 10, 15):
+            draw.text((left + (epoch-1)*320/14-4, 278), str(epoch), fill=ink)
+        draw.text((left+145, 298), "Epoch", fill=ink)
+    image.save(OUT / "learning_curves.png")
+    image = Image.new("RGB", (600, 435), "white")
+    draw = ImageDraw.Draw(image)
+    draw.text((22, 15), "Validation confusion matrix", fill=ink, font_size=22)
+    draw.text((23, 51), "Rows: actual material    Columns: predicted material", fill=ink, font_size=16)
+    for i, label in enumerate(CLASSES):
+        draw.text((125+90*i, 91), label, fill=ink)
+        draw.text((22, 135+58*i), label, fill=ink, font_size=15)
+        for j, value in enumerate(matrix[i].tolist()):
+            x, y = 110+90*j, 115+58*i
+            v = value / max(1, matrix.max().item())
+            draw.rectangle((x,y,x+88,y+56), fill=(int(240-217*v), int(247-140*v), int(249-129*v)))
+            draw.text((x+44,y+28), str(value), anchor="mm", fill="white" if v>.65 else ink, font_size=18)
+    image.save(OUT / "confusion_matrix.png")
 
 
 def main():
-    torch.manual_seed(0)
-    train_loader, val_loader = make_loaders()
-    model = build_model(MODEL).to(DEVICE)
-    trainable = [p for p in model.parameters() if p.requires_grad]
-    print(f"{MODEL} on {DEVICE}: {sum(p.numel() for p in trainable):,} parameters to train")
-    optimizer = torch.optim.AdamW(trainable, lr=LEARNING_RATE)
-    loss_fn = nn.CrossEntropyLoss()
-
-    best = -1.0
-    for epoch in range(1, EPOCHS + 1):
-        start = time.time()
-        loss = train_one_epoch(model, train_loader, optimizer, loss_fn)
-        accuracy = evaluate(model, val_loader)
-        kept = ""
-        if accuracy > best:
-            best, kept = accuracy, "  <- saved"
+    os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
+    random.seed(SEED)
+    torch.manual_seed(SEED)
+    torch.use_deterministic_algorithms(True)
+    torch.set_num_threads(min(4, torch.get_num_threads()))
+    train, val = make_loaders()
+    model = build_model(MODEL, pretrained=True).to(DEVICE)
+    optimizer = torch.optim.AdamW((p for p in model.parameters() if p.requires_grad), lr=LEARNING_RATE)
+    criterion = nn.CrossEntropyLoss()
+    OUT.mkdir(exist_ok=True)
+    best, history = (-1, 0), []
+    start = time.perf_counter()
+    for epoch in range(1, EPOCHS+1):
+        tick = time.perf_counter()
+        loss, acc, _ = run_epoch(model, train, criterion, optimizer)
+        training_seconds = time.perf_counter() - tick
+        val_loss, val_acc, _ = run_epoch(model, val, criterion)
+        row = dict(epoch=epoch, train_loss=loss, train_accuracy=acc, val_loss=val_loss,
+                   val_accuracy=val_acc, learning_rate=optimizer.param_groups[0]["lr"],
+                   training_seconds=training_seconds, epoch_seconds=time.perf_counter()-tick)
+        history.append(row)
+        if (val_acc, -val_loss) > best:
+            best, best_epoch = (val_acc, -val_loss), epoch
             save_model(model, MODEL)
-        print(f"epoch {epoch}/{EPOCHS}  loss {loss:.3f}  validation accuracy {accuracy:.1%}  ({time.time() - start:.0f} s){kept}")
-    print(f"Best validation accuracy: {best:.1%}. Now try it: streamlit run app.py")
+        write_csv("history.csv", history)
+        print(f"Epoch {epoch:2d}  train {acc:.1%}  validation {val_acc:.1%}", flush=True)
+    seconds = time.perf_counter()-start
+    restored = load_model().to(DEVICE)
+    _, restored_acc, matrix = run_epoch(restored, val, criterion)
+    with Image.open(val.dataset.dataset.samples[val.dataset.indices[0]][0]) as image:
+        probs = predict(restored, [image])
+    if restored_acc != best[0] or probs.shape != (1, 5) or not torch.allclose(probs.sum(1), torch.ones(1)):
+        raise RuntimeError("Checkpoint verification failed")
+    scores = []
+    for i, label in enumerate(CLASSES):
+        tp = matrix[i,i].item()
+        support, predicted = matrix[i].sum().item(), matrix[:,i].sum().item()
+        scores.append(dict(label=label, precision=tp/max(1,predicted), recall=tp/support,
+                           f1=2*tp/(predicted+support), support=support))
+    write_csv("per_class.csv", scores)
+    plots(history, matrix)
+    summary = dict(best=history[best_epoch-1], seconds=seconds, device=DEVICE,
+                   hardware=torch.cuda.get_device_name() if DEVICE=="cuda" else platform.processor(),
+                   macro_f1=sum(r["f1"] for r in scores)/len(scores), confusion_matrix=matrix.tolist())
+    (OUT / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    print(summary)
 
 
 if __name__ == "__main__":
